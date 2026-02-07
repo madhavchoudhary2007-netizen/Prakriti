@@ -1,0 +1,3679 @@
+[
+  {
+    "common_name": "Ashwagandha",
+    "scientific_name": "Withania somnifera",
+    "family": "Solanaceae",
+    "hindi_name": "Asgandh",
+    "sanskrit_name": "Ashwagandha",
+    "regional_names": {
+      "Tamil": "Amukkura",
+      "Telugu": "Penneru",
+      "Kannada": "Angarberu",
+      "Malayalam": "Amukkuram"
+    },
+    "description": "A small woody shrub with velvety leaves and red berries, widely regarded as the most important herb in the Ayurvedic system for its rejuvenating and adaptogenic properties.",
+    "habitat": "Dry regions, stony soils, and open sunny areas up to 1500m altitude",
+    "distribution": "Throughout drier parts of India — Rajasthan, Madhya Pradesh, Gujarat, Maharashtra, Punjab",
+    "parts_used": "Roots, leaves, berries",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Classified as a Rasayana (rejuvenator) in Ayurveda, used for over 3000 years to increase vitality and longevity",
+        "cultural_significance": "One of the most sacred herbs in Ayurveda, its name means 'smell of the horse' indicating the strength it imparts",
+        "preparation_method": "Root powder mixed with warm milk and honey, taken before bedtime",
+        "folk_name": "Indian Ginseng"
+      },
+      {
+        "community_source": "Tribal communities of Rajasthan",
+        "traditional_context": "Bhil and Meena tribes use root paste externally for joint swelling and internally as a general tonic",
+        "cultural_significance": "Considered a vital plant in folk medicine for restoring vitality in the elderly",
+        "preparation_method": "Root decoction boiled with jaggery",
+        "folk_name": "Asgandh"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Root extract acts as a powerful adaptogen, reducing cortisol levels and modulating the stress response",
+        "plant_part_used": "Root",
+        "preparation": "Root powder (3-6g) mixed with warm milk or water, taken daily",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Multiple clinical trials show significant reduction in stress and anxiety scores (Journal of Alternative and Complementary Medicine)"
+      },
+      {
+        "ailment": "Immunity",
+        "treatment_description": "Enhances immune cell activity including natural killer cells and macrophages",
+        "plant_part_used": "Root",
+        "preparation": "Root powder or standardized extract capsules",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies show increased immunoglobulin production and white blood cell counts"
+      },
+      {
+        "ailment": "Joint pain",
+        "treatment_description": "Anti-inflammatory properties help reduce joint pain and swelling in arthritis",
+        "plant_part_used": "Root, leaves",
+        "preparation": "Root paste applied externally or root powder consumed with warm water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Withanolides demonstrate significant anti-inflammatory activity in multiple studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Adaptogen",
+        "effect_on_nervous_system": "Modulates the hypothalamic-pituitary-adrenal (HPA) axis, reduces neuronal excitotoxicity, and promotes neuroregeneration",
+        "bioelectric_classification": "Neural modulator and bioelectric stabilizer",
+        "traditional_description": "Described as 'balya' (strength-giving) and 'medhya' (intellect-promoting) in Ayurveda, calms the mind while strengthening the body",
+        "modern_correlation": "Withanolides mimic GABA activity, reducing overexcitation of neural circuits and stabilizing bioelectric signaling",
+        "neurotransmitter_effects": "GABAergic activity (mimics GABA at receptors), modulates serotonin levels, reduces cortisol-mediated neurotoxicity"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Withanolides",
+        "compound_type": "Steroidal lactone",
+        "biological_activity": "Adaptogenic, anti-inflammatory, immunomodulatory, and neuroprotective effects"
+      },
+      {
+        "compound_name": "Withaferin A",
+        "compound_type": "Steroidal lactone",
+        "biological_activity": "Potent anti-tumor, anti-angiogenic, and anti-inflammatory compound"
+      },
+      {
+        "compound_name": "Sitoindosides",
+        "compound_type": "Glycowithanolides",
+        "biological_activity": "Significant anti-stress and nootropic activity, enhance memory and learning"
+      }
+    ]
+  },
+  {
+    "common_name": "Tulsi",
+    "scientific_name": "Ocimum tenuiflorum",
+    "family": "Lamiaceae",
+    "hindi_name": "Tulsi",
+    "sanskrit_name": "Tulasi",
+    "regional_names": {
+      "Tamil": "Thulasi",
+      "Telugu": "Tulasi",
+      "Kannada": "Tulasi",
+      "Malayalam": "Tulasi",
+      "Bengali": "Tulsi"
+    },
+    "description": "An aromatic perennial herb sacred in Hinduism, with green or purple leaves and a strong clove-like fragrance, widely cultivated in Indian households.",
+    "habitat": "Tropical and subtropical regions, commonly grown in household gardens and temple courtyards",
+    "distribution": "Throughout India, cultivated widely in all states",
+    "parts_used": "Leaves, seeds, roots, flowers",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Hindu religious tradition",
+        "traditional_context": "Worshipped as a manifestation of Goddess Lakshmi, planted in nearly every Hindu household for spiritual purification",
+        "cultural_significance": "Considered the most sacred plant in Hinduism, used in daily puja rituals and religious ceremonies",
+        "preparation_method": "Fresh leaves consumed raw, as tea, or juice extracted with honey",
+        "folk_name": "Holy Basil"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Cough",
+        "treatment_description": "Expectorant and bronchodilator properties help relieve cough and clear respiratory passages",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaf juice with honey, or decoction of leaves with ginger",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies confirm bronchodilatory and anti-tussive effects"
+      },
+      {
+        "ailment": "Fever",
+        "treatment_description": "Antipyretic properties help reduce body temperature during infections",
+        "plant_part_used": "Leaves, seeds",
+        "preparation": "Decoction of leaves with black pepper and honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Eugenol and other volatile oils demonstrate antipyretic activity"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Acts as a natural adaptogen, reducing stress hormones and promoting mental clarity",
+        "plant_part_used": "Leaves",
+        "preparation": "Tulsi tea made from fresh or dried leaves",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Randomized controlled trials show significant reduction in generalized anxiety"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Adaptogen",
+        "effect_on_nervous_system": "Reduces stress-induced neurochemical changes, protects neurons from oxidative damage",
+        "bioelectric_classification": "Bioelectric stabilizer",
+        "traditional_description": "Described as 'sattvic' in Ayurveda — purifies the mind and promotes clarity of thought",
+        "modern_correlation": "Eugenol and rosmarinic acid reduce neuroinflammation and stabilize neural membrane potentials",
+        "neurotransmitter_effects": "Modulates cortisol and corticosterone levels, influences serotonergic pathways"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Eugenol",
+        "compound_type": "Phenylpropanoid",
+        "biological_activity": "Anti-inflammatory, analgesic, antimicrobial, and antioxidant"
+      },
+      {
+        "compound_name": "Rosmarinic acid",
+        "compound_type": "Polyphenol",
+        "biological_activity": "Potent antioxidant, anti-inflammatory, and neuroprotective"
+      },
+      {
+        "compound_name": "Ursolic acid",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Anti-inflammatory, anticancer, and hepatoprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Neem",
+    "scientific_name": "Azadirachta indica",
+    "family": "Meliaceae",
+    "hindi_name": "Neem",
+    "sanskrit_name": "Nimba",
+    "regional_names": {
+      "Tamil": "Vembu",
+      "Telugu": "Vepa",
+      "Kannada": "Bevu",
+      "Malayalam": "Aryaveppu"
+    },
+    "description": "A large evergreen tree known as the 'village pharmacy' in India, with bitter leaves and remarkable antimicrobial properties used for centuries.",
+    "habitat": "Tropical and semi-tropical regions, dry and arid areas",
+    "distribution": "Throughout India, especially common in Uttar Pradesh, Tamil Nadu, Karnataka, and Rajasthan",
+    "parts_used": "Leaves, bark, seeds, oil, flowers",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Pan-Indian folk tradition",
+        "traditional_context": "Called 'Sarva Roga Nivarini' (healer of all ailments) in folk medicine, used extensively in rural India for pest control and medicine",
+        "cultural_significance": "Neem leaves are hung at doorways during festivals to ward off evil spirits and disease; used in Ugadi celebrations",
+        "preparation_method": "Leaves chewed raw for blood purification, bark decoction for fever, oil applied for skin",
+        "folk_name": "Village Pharmacy"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Powerful antibacterial, antifungal, and anti-inflammatory properties treat acne, eczema, and various skin infections",
+        "plant_part_used": "Leaves, oil",
+        "preparation": "Leaf paste applied topically or neem oil diluted for skin application",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Azadirachtin and nimbin show broad-spectrum antimicrobial activity in clinical studies"
+      },
+      {
+        "ailment": "Fever",
+        "treatment_description": "Antipyretic and antimalarial properties effective in reducing fever from various infections",
+        "plant_part_used": "Bark, leaves",
+        "preparation": "Bark decoction or leaf juice taken internally",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Gedunin shows significant antimalarial activity comparable to chloroquine in vitro"
+      },
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Leaf extracts show hypoglycemic activity, helping regulate blood sugar levels",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaf juice or dried leaf powder consumed with water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Multiple studies confirm blood glucose-lowering effects of neem leaf extract"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine sedative",
+        "effect_on_nervous_system": "Mild sedative effects on the central nervous system, reduces anxiety-like behavior",
+        "bioelectric_classification": "Neural modulator",
+        "traditional_description": "Described in Ayurveda as cooling and calming to pitta-related mental agitation",
+        "modern_correlation": "Nimbidin and related compounds show mild anxiolytic effects in animal models",
+        "neurotransmitter_effects": "Modulates GABAergic transmission, mild sedative influence on CNS excitability"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Azadirachtin",
+        "compound_type": "Tetranortriterpenoid",
+        "biological_activity": "Potent insecticidal and anti-feedant, also antimicrobial"
+      },
+      {
+        "compound_name": "Nimbin",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Anti-inflammatory, antipyretic, and antifungal"
+      },
+      {
+        "compound_name": "Gedunin",
+        "compound_type": "Limonoid",
+        "biological_activity": "Antimalarial, antifungal, and anticancer activity"
+      }
+    ]
+  },
+  {
+    "common_name": "Turmeric",
+    "scientific_name": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "hindi_name": "Haldi",
+    "sanskrit_name": "Haridra",
+    "regional_names": {
+      "Tamil": "Manjal",
+      "Telugu": "Pasupu",
+      "Kannada": "Arisina",
+      "Malayalam": "Manjal",
+      "Bengali": "Holud"
+    },
+    "description": "A rhizomatous perennial herb with brilliant golden-yellow rhizomes, one of the most extensively researched medicinal plants in the world.",
+    "habitat": "Tropical and subtropical regions with well-drained, fertile soils and adequate rainfall",
+    "distribution": "Cultivated widely across India — Andhra Pradesh, Tamil Nadu, Odisha, Karnataka, West Bengal, and Maharashtra",
+    "parts_used": "Rhizome",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Siddha traditions",
+        "traditional_context": "Used for over 4000 years in Ayurveda as a blood purifier, anti-inflammatory, and wound healer; integral to Siddha medicine for skin diseases",
+        "cultural_significance": "Central to Indian weddings (Haldi ceremony), daily cooking, and religious rituals; symbolizes purity and prosperity",
+        "preparation_method": "Fresh rhizome paste applied topically; dried powder used in cooking and as medicine mixed with warm milk (golden milk)",
+        "folk_name": "Indian Saffron"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Inflammation",
+        "treatment_description": "Curcumin is one of nature's most powerful anti-inflammatory compounds, inhibiting NF-kB and COX-2 pathways",
+        "plant_part_used": "Rhizome",
+        "preparation": "Turmeric powder (1-3g) with black pepper and warm milk or water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Hundreds of studies confirm anti-inflammatory activity comparable to pharmaceutical agents"
+      },
+      {
+        "ailment": "Wound healing",
+        "treatment_description": "Antiseptic and regenerative properties accelerate wound healing and prevent infection",
+        "plant_part_used": "Rhizome",
+        "preparation": "Fresh turmeric paste applied directly to wounds",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies confirm accelerated wound closure and reduced infection rates"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Stimulates bile production, reduces bloating, and alleviates symptoms of indigestion",
+        "plant_part_used": "Rhizome",
+        "preparation": "Turmeric powder in warm water before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies confirm cholagogue and carminative effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine tonic",
+        "effect_on_nervous_system": "Crosses the blood-brain barrier, reduces neuroinflammation, promotes neurogenesis and neuroplasticity",
+        "bioelectric_classification": "Synaptic enhancer and neural protector",
+        "traditional_description": "Ayurveda describes turmeric as improving 'medha' (intellect) and clearing 'tamas' (mental inertia)",
+        "modern_correlation": "Curcumin increases BDNF levels, promoting synaptic plasticity and neural circuit formation",
+        "neurotransmitter_effects": "Increases serotonin and dopamine levels by inhibiting MAO enzymes; modulates BDNF for neuroplasticity"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Curcumin",
+        "compound_type": "Diarylheptanoid (Polyphenol)",
+        "biological_activity": "Anti-inflammatory, antioxidant, anticancer, neuroprotective, and hepatoprotective"
+      },
+      {
+        "compound_name": "Demethoxycurcumin",
+        "compound_type": "Curcuminoid",
+        "biological_activity": "Antioxidant and anti-inflammatory, enhances curcumin activity"
+      },
+      {
+        "compound_name": "Turmerone",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "Promotes neural stem cell proliferation and neuroprotection"
+      }
+    ]
+  },
+  {
+    "common_name": "Brahmi",
+    "scientific_name": "Bacopa monnieri",
+    "family": "Plantaginaceae",
+    "hindi_name": "Brahmi",
+    "sanskrit_name": "Brahmi",
+    "regional_names": {
+      "Tamil": "Neer Brahmi",
+      "Telugu": "Sambraani chettu",
+      "Kannada": "Jala Brahmi",
+      "Malayalam": "Brahmi"
+    },
+    "description": "A small creeping succulent herb found in wetlands and muddy shores, one of the most revered brain tonics in Ayurvedic medicine.",
+    "habitat": "Wetlands, marshy areas, shallow water, and muddy shores",
+    "distribution": "Throughout India, especially in wet tropical regions of Southern and Eastern India",
+    "parts_used": "Whole plant, especially leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition (Charaka Samhita)",
+        "traditional_context": "Named after Lord Brahma, the creator, indicating its supreme position among brain tonics; prescribed in the Charaka Samhita as a 'medhya rasayana'",
+        "cultural_significance": "Traditionally given to children and scholars to enhance memory and learning capacity; mentioned in ancient Vedic texts",
+        "preparation_method": "Fresh leaf juice with honey, or dried leaf powder with ghee for memory enhancement",
+        "folk_name": "Water Hyssop"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Memory and cognition",
+        "treatment_description": "Enhances memory consolidation, learning rate, and information processing speed through multiple neurochemical pathways",
+        "plant_part_used": "Whole plant",
+        "preparation": "Standardized extract (300mg bacosides) or fresh juice with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Multiple double-blind RCTs show significant improvement in memory and cognitive function"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Adaptogenic properties help reduce cortisol levels and anxiety",
+        "plant_part_used": "Whole plant",
+        "preparation": "Dried herb powder or standardized extract",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical trials demonstrate significant anxiolytic effects comparable to lorazepam in animal models"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine tonic",
+        "effect_on_nervous_system": "Enhances synaptic transmission, promotes dendritic branching and neuronal communication, repairs damaged neurons",
+        "bioelectric_classification": "Synaptic enhancer and neural regenerator",
+        "traditional_description": "Called 'medhya rasayana' — the supreme intellect rejuvenator that sharpens the mind and calms the spirit",
+        "modern_correlation": "Bacosides enhance kinase activity, promote neuronal synthesis, and restore synaptic activity in depleted neurons",
+        "neurotransmitter_effects": "Enhances acetylcholine synthesis (cholinergic), modulates serotonin (5-HT3A receptor), increases GABA levels"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Bacosides A and B",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Primary nootropic compounds — enhance nerve impulse transmission and repair damaged neurons"
+      },
+      {
+        "compound_name": "Bacopasides",
+        "compound_type": "Saponin glycoside",
+        "biological_activity": "Neuroprotective, antioxidant, and cognitive-enhancing properties"
+      },
+      {
+        "compound_name": "Brahmine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Cardiac tonic and mild sedative activity"
+      }
+    ]
+  },
+  {
+    "common_name": "Amla",
+    "scientific_name": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "hindi_name": "Amla",
+    "sanskrit_name": "Amalaki",
+    "regional_names": {
+      "Tamil": "Nellikai",
+      "Telugu": "Usirikai",
+      "Kannada": "Nellikai",
+      "Malayalam": "Nellika"
+    },
+    "description": "A medium-sized deciduous tree bearing small, round, green-yellow fruits that are one of the richest natural sources of Vitamin C.",
+    "habitat": "Mixed deciduous forests, dry deciduous and evergreen forests",
+    "distribution": "Throughout India — common in Uttar Pradesh, Madhya Pradesh, Rajasthan, and Southern Indian hills",
+    "parts_used": "Fruit, seeds, bark, leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "A key ingredient in Triphala and Chyawanprash, considered the best among rejuvenating herbs in Charaka Samhita",
+        "cultural_significance": "The Amla tree is worshipped on Amalaki Ekadashi; fruits considered divine gifts; central to many Ayurvedic formulations",
+        "preparation_method": "Fresh fruit eaten raw, juice consumed with honey, or dried powder mixed in water; also made into pickles and preserves",
+        "folk_name": "Indian Gooseberry"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Immunity",
+        "treatment_description": "Exceptionally rich in Vitamin C and antioxidants, enhances immune cell function and resistance to infection",
+        "plant_part_used": "Fruit",
+        "preparation": "Fresh fruit juice, dried powder, or Chyawanprash preparation",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "One amla fruit contains as much Vitamin C as 20 oranges; potent immunomodulatory effects confirmed"
+      },
+      {
+        "ailment": "Hair loss",
+        "treatment_description": "Strengthens hair follicles, reduces premature graying, and promotes hair growth",
+        "plant_part_used": "Fruit",
+        "preparation": "Amla oil for scalp massage or dried fruit powder consumed internally",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Rich in tannins and vitamin C that strengthen hair shaft and reduce follicular damage"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Regulates digestive fire (agni), relieves hyperacidity, and promotes healthy bowel function",
+        "plant_part_used": "Fruit",
+        "preparation": "Fresh juice or dried powder with water before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates gastroprotective and anti-ulcer activity in clinical studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Nootropic",
+        "effect_on_nervous_system": "Powerful antioxidant protection of neural tissue, reduces oxidative stress-induced neurodegeneration",
+        "bioelectric_classification": "Neural protector",
+        "traditional_description": "Classified as 'medhya' (intellect-promoting) in Ayurveda; Amalaki Rasayana is prescribed for mental clarity and longevity",
+        "modern_correlation": "High antioxidant content (gallic acid, ellagic acid) protects neurons from free radical damage and maintains membrane potential stability",
+        "neurotransmitter_effects": "Reduces acetylcholinesterase activity, thereby preserving acetylcholine levels for cognitive function"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Ascorbic acid (Vitamin C)",
+        "compound_type": "Vitamin",
+        "biological_activity": "Powerful antioxidant, immune booster, collagen synthesis promoter"
+      },
+      {
+        "compound_name": "Gallic acid",
+        "compound_type": "Phenolic acid",
+        "biological_activity": "Antioxidant, anti-inflammatory, and neuroprotective"
+      },
+      {
+        "compound_name": "Emblicanin A and B",
+        "compound_type": "Hydrolyzable tannin",
+        "biological_activity": "Potent free radical scavengers with sustained antioxidant activity"
+      }
+    ]
+  },
+  {
+    "common_name": "Giloy",
+    "scientific_name": "Tinospora cordifolia",
+    "family": "Menispermaceae",
+    "hindi_name": "Giloy",
+    "sanskrit_name": "Guduchi",
+    "regional_names": {
+      "Tamil": "Seenthil",
+      "Telugu": "Tippa Teega",
+      "Kannada": "Amrutha Balli",
+      "Malayalam": "Amruthu"
+    },
+    "description": "A large, deciduous climbing shrub with heart-shaped leaves, known as 'Amrita' (the divine nectar) for its wide-ranging immunomodulatory properties.",
+    "habitat": "Tropical and subtropical deciduous forests, often climbing on neem and mango trees",
+    "distribution": "Throughout India up to 300m altitude — common in Bihar, Uttar Pradesh, Maharashtra, Karnataka",
+    "parts_used": "Stem, leaves, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Called 'Amrita' (nectar of immortality) — believed to keep celestial beings eternally young; one of the three Amrit plants",
+        "cultural_significance": "In mythology, Amrita drops fell from heaven and wherever they touched earth, Giloy sprouted; considered divine",
+        "preparation_method": "Stem juice consumed fresh, or stem decoction (kadha) with black pepper for fever and immunity",
+        "folk_name": "Heart-leaved Moonseed"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Fever",
+        "treatment_description": "Potent antipyretic effective against chronic and recurrent fevers, including dengue and malaria-related fevers",
+        "plant_part_used": "Stem",
+        "preparation": "Stem decoction or fresh juice with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies confirm significant antipyretic activity; reduces platelet destruction in dengue"
+      },
+      {
+        "ailment": "Immunity",
+        "treatment_description": "Powerful immunomodulator that activates macrophages, increases antibody production, and enhances innate immunity",
+        "plant_part_used": "Stem",
+        "preparation": "Stem powder or extract, often combined with other herbs",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Tinosporin and related compounds show significant immunostimulatory activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Adaptogen",
+        "effect_on_nervous_system": "Neuroprotective against oxidative stress, supports cognitive function during illness and recovery",
+        "bioelectric_classification": "Neural protector and bioelectric stabilizer",
+        "traditional_description": "Described as 'medhya' (intellect-enhancing) and 'balya' (strengthening) — restores mental clarity especially after illness",
+        "modern_correlation": "Berberine and related alkaloids show neuroprotective effects against excitotoxicity and oxidative damage",
+        "neurotransmitter_effects": "Modulates dopaminergic signaling, protects against dopamine depletion in stress conditions"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Berberine",
+        "compound_type": "Isoquinoline alkaloid",
+        "biological_activity": "Anti-inflammatory, antimicrobial, antidiabetic, and neuroprotective"
+      },
+      {
+        "compound_name": "Tinosporin",
+        "compound_type": "Diterpenoid",
+        "biological_activity": "Immunomodulatory — activates macrophages and enhances immune response"
+      },
+      {
+        "compound_name": "Giloin",
+        "compound_type": "Diterpenoid glycoside",
+        "biological_activity": "Antipyretic, anti-inflammatory, and hepatoprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Aloe Vera",
+    "scientific_name": "Aloe barbadensis miller",
+    "family": "Asphodelaceae",
+    "hindi_name": "Ghritkumari",
+    "sanskrit_name": "Kumari",
+    "regional_names": {
+      "Tamil": "Katralai",
+      "Telugu": "Kalabanda",
+      "Kannada": "Lolisara",
+      "Malayalam": "Kumari"
+    },
+    "description": "A succulent perennial with thick, fleshy leaves containing clear gel, widely used in traditional medicine and modern cosmetics for skin care and internal healing.",
+    "habitat": "Arid and semi-arid tropical climates, well-drained sandy soil",
+    "distribution": "Cultivated throughout India — Rajasthan, Gujarat, Maharashtra, Andhra Pradesh",
+    "parts_used": "Leaf gel, leaf latex",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Unani traditions",
+        "traditional_context": "Known as 'Kumari' (young maiden) in Ayurveda indicating its rejuvenating properties; used in Unani medicine as 'Elwa' for digestive disorders",
+        "cultural_significance": "Widely grown in Indian households for first-aid purposes; considered a symbol of good health and beauty",
+        "preparation_method": "Fresh gel applied directly to skin or consumed as juice; latex used as a purgative",
+        "folk_name": "Ghrit Kumari"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Gel provides cooling, moisturizing, and healing properties for burns, cuts, and various skin conditions",
+        "plant_part_used": "Leaf gel",
+        "preparation": "Fresh gel applied directly to affected area",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Acemannan in gel promotes wound healing and skin repair through multiple pathways"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Soothes the digestive tract, alleviates constipation, and helps with acid reflux",
+        "plant_part_used": "Leaf gel, leaf latex",
+        "preparation": "Fresh gel juice consumed on empty stomach",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies confirm improvement in IBS symptoms and reduction in gastric acid"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine sedative",
+        "effect_on_nervous_system": "Cooling effect on nervous system, reduces inflammation-mediated neural irritation",
+        "bioelectric_classification": "Bioelectric coolant",
+        "traditional_description": "Ayurveda classifies it as 'sheeta virya' (cooling potency), calming pitta-related agitation of mind and nerves",
+        "modern_correlation": "Anti-inflammatory compounds reduce neuroinflammation and associated neural excitability",
+        "neurotransmitter_effects": "Indirect modulation through anti-inflammatory pathways reducing pro-inflammatory cytokines that affect neural function"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Acemannan",
+        "compound_type": "Polysaccharide",
+        "biological_activity": "Immunostimulatory, wound healing, and antiviral properties"
+      },
+      {
+        "compound_name": "Aloin",
+        "compound_type": "Anthraquinone glycoside",
+        "biological_activity": "Laxative, anti-inflammatory, and antimicrobial"
+      },
+      {
+        "compound_name": "Aloe-emodin",
+        "compound_type": "Anthraquinone",
+        "biological_activity": "Anticancer, antiviral, and hepatoprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Arjuna",
+    "scientific_name": "Terminalia arjuna",
+    "family": "Combretaceae",
+    "hindi_name": "Arjun",
+    "sanskrit_name": "Arjuna",
+    "regional_names": {
+      "Tamil": "Marudam Pattai",
+      "Telugu": "Tella Maddi",
+      "Kannada": "Holematti",
+      "Malayalam": "Neermaruthu"
+    },
+    "description": "A large evergreen tree with smooth grey bark, one of the most important cardioprotective herbs in Ayurveda, named after the warrior Arjuna.",
+    "habitat": "Along river banks and streams, moist deciduous forests",
+    "distribution": "Throughout India — found along rivers in Madhya Pradesh, Uttar Pradesh, South India, West Bengal",
+    "parts_used": "Bark, leaves, fruits",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition (Vagbhata)",
+        "traditional_context": "Mentioned by Vagbhata as the primary cardiac tonic; Arjuna bark decoction is the classical heart remedy of Ayurveda",
+        "cultural_significance": "Named after the legendary warrior Arjuna from the Mahabharata, symbolizing strength and protection of the heart",
+        "preparation_method": "Bark powder (Arjunarishta) boiled in milk or water, consumed twice daily for heart health",
+        "folk_name": "Arjun Tree"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Heart disease",
+        "treatment_description": "Strengthens cardiac muscle, reduces cholesterol, regulates blood pressure, and improves cardiac output",
+        "plant_part_used": "Bark",
+        "preparation": "Bark powder boiled in milk (Arjuna Ksheera Paka) or bark decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical trials show improvement in ejection fraction and reduction in angina episodes"
+      },
+      {
+        "ailment": "Blood pressure",
+        "treatment_description": "Mild hypotensive effect through vasodilation and reduction in peripheral resistance",
+        "plant_part_used": "Bark",
+        "preparation": "Bark powder with water or milk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies demonstrate ACE-inhibitory and antihypertensive activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Supports cardiovascular autonomic function, reduces sympathetic overactivation in cardiac patients",
+        "bioelectric_classification": "Cardiac bioelectric regulator",
+        "traditional_description": "Described as 'hridya' (cardiac tonic) in Ayurveda — strengthens the electrical and muscular function of the heart",
+        "modern_correlation": "Arjunolic acid modulates cardiac ion channels and reduces arrhythmia risk through bioelectric stabilization",
+        "neurotransmitter_effects": "Regulates autonomic nervous system balance — reduces excess sympathetic (fight-or-flight) activation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Arjunolic acid",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Cardioprotective, antioxidant, and anti-atherogenic"
+      },
+      {
+        "compound_name": "Arjunetin",
+        "compound_type": "Triterpenoid glycoside",
+        "biological_activity": "Cardiotonic, hypotensive, and anti-ischemic"
+      },
+      {
+        "compound_name": "Arjunone",
+        "compound_type": "Flavonoid",
+        "biological_activity": "Antioxidant and myocardial protective activity"
+      }
+    ]
+  },
+  {
+    "common_name": "Shatavari",
+    "scientific_name": "Asparagus racemosus",
+    "family": "Asparagaceae",
+    "hindi_name": "Shatavar",
+    "sanskrit_name": "Shatavari",
+    "regional_names": {
+      "Tamil": "Thanneer Vittan Kilangu",
+      "Telugu": "Challagadda",
+      "Kannada": "Majjige Gadde",
+      "Malayalam": "Sathavari"
+    },
+    "description": "A thorny climbing plant with pine needle-like leaves and tuberous roots, known as 'Queen of Herbs' and the foremost female rejuvenative in Ayurveda.",
+    "habitat": "Tropical and subtropical forests, grows in shady areas and low jungles",
+    "distribution": "Throughout India — especially in tropical regions of Southern, Central, and Northern India up to 1500m",
+    "parts_used": "Tuberous roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Name means 'she who possesses a hundred husbands' — primary female reproductive tonic in Ayurveda for fertility and vitality",
+        "cultural_significance": "Considered the most important herb for women's health in the Ayurvedic tradition; balances female hormones across all life stages",
+        "preparation_method": "Root powder mixed with warm milk and ghee; also prepared as a medicated ghee (Shatavari Ghrita)",
+        "folk_name": "Queen of Herbs"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Reproductive health",
+        "treatment_description": "Supports female reproductive health including fertility, lactation, and hormonal balance through all life stages",
+        "plant_part_used": "Root",
+        "preparation": "Root powder with warm milk and honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Steroidal saponins (shatavarin) demonstrate estrogenic activity and galactagogue effects"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Soothes and protects the gastrointestinal mucosa, relieves hyperacidity and ulcers",
+        "plant_part_used": "Root",
+        "preparation": "Root powder with cool water or milk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates significant anti-ulcer and gastroprotective activity in clinical studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Adaptogen",
+        "effect_on_nervous_system": "Calms the nervous system while building nerve tissue strength; reduces stress-related neural damage",
+        "bioelectric_classification": "Neural nourisher and bioelectric stabilizer",
+        "traditional_description": "Described as 'medhya' and 'balya' — nourishes the mind and strengthens the nervous tissue",
+        "modern_correlation": "Shatavarin supports myelin sheath integrity and reduces cortisol-mediated neuronal damage",
+        "neurotransmitter_effects": "Modulates serotonergic pathways, has mild anxiolytic effects through GABA receptor interaction"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Shatavarin",
+        "compound_type": "Steroidal saponin",
+        "biological_activity": "Estrogenic, galactagogue, and adaptogenic"
+      },
+      {
+        "compound_name": "Racemosol",
+        "compound_type": "Isoflavone",
+        "biological_activity": "Antioxidant and phytoestrogenic activity"
+      },
+      {
+        "compound_name": "Asparagamine A",
+        "compound_type": "Polycyclic alkaloid",
+        "biological_activity": "Immunomodulatory and cytotoxic against cancer cell lines"
+      }
+    ]
+  },
+  {
+    "common_name": "Bhringraj",
+    "scientific_name": "Eclipta prostrata",
+    "family": "Asteraceae",
+    "hindi_name": "Bhringraj",
+    "sanskrit_name": "Bhringaraja",
+    "regional_names": {
+      "Tamil": "Karisalankanni",
+      "Telugu": "Galagara",
+      "Kannada": "Ajagara",
+      "Malayalam": "Kanjunni"
+    },
+    "description": "A creeping herb with white daisy-like flowers, considered the king of herbs for hair care and a potent liver tonic in Ayurvedic medicine.",
+    "habitat": "Moist, marshy areas, near water bodies and in wastelands",
+    "distribution": "Throughout India in tropical and subtropical regions",
+    "parts_used": "Whole plant, especially leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Name means 'ruler of the hair' — the supreme hair tonic; also a key hepatoprotective herb in Ayurveda",
+        "cultural_significance": "Considered one of the best Rasayana herbs; Bhringraj oil is a classical Ayurvedic preparation for hair vitality",
+        "preparation_method": "Fresh juice applied to scalp or oil prepared by cooking leaves in coconut/sesame oil",
+        "folk_name": "False Daisy"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Hair loss",
+        "treatment_description": "Stimulates hair follicles, reduces hair fall, prevents premature graying, and promotes thick hair growth",
+        "plant_part_used": "Leaves",
+        "preparation": "Bhringraj oil for scalp massage or fresh juice applied to scalp",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies show significant hair growth promotion comparable to minoxidil in animal models"
+      },
+      {
+        "ailment": "Liver disorders",
+        "treatment_description": "Potent hepatoprotective and hepato-regenerative properties, helps in jaundice and liver cirrhosis",
+        "plant_part_used": "Whole plant",
+        "preparation": "Fresh juice or powder with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Wedelolactone demonstrates significant hepatoprotective activity against various toxins"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic",
+        "effect_on_nervous_system": "Calms mental agitation, promotes restful sleep, and supports neural tissue health",
+        "bioelectric_classification": "Neural calming agent",
+        "traditional_description": "Ayurveda describes it as calming 'vata' in the head region, settling the mind and promoting peaceful sleep",
+        "modern_correlation": "Wedelolactone and related compounds show neuroprotective effects against oxidative neuronal damage",
+        "neurotransmitter_effects": "Mild GABAergic activity contributing to anxiolytic and sleep-promoting effects"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Wedelolactone",
+        "compound_type": "Coumestan",
+        "biological_activity": "Hepatoprotective, anti-inflammatory, anti-venom, and hair growth promoting"
+      },
+      {
+        "compound_name": "Eclalbasaponins",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Hepatoprotective and immunomodulatory"
+      },
+      {
+        "compound_name": "Demethylwedelolactone",
+        "compound_type": "Coumestan",
+        "biological_activity": "Antioxidant, anti-hepatotoxic, and anti-inflammatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Shankhpushpi",
+    "scientific_name": "Convolvulus pluricaulis",
+    "family": "Convolvulaceae",
+    "hindi_name": "Shankhpushpi",
+    "sanskrit_name": "Shankhapushpi",
+    "regional_names": {
+      "Tamil": "Shankhapushpi",
+      "Telugu": "Shankhapushpam",
+      "Kannada": "Shankhapushpi",
+      "Malayalam": "Shankhupushpam"
+    },
+    "description": "A perennial herb with conch-shaped blue flowers, one of the four classical 'medhya rasayana' (intellect rejuvenators) of Ayurveda.",
+    "habitat": "Sandy and rocky areas, open wastelands, dry plains",
+    "distribution": "Throughout India — common in Northern and Western India, especially Rajasthan and Gujarat",
+    "parts_used": "Whole plant",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition (Charaka Samhita)",
+        "traditional_context": "One of four 'medhya rasayana' herbs prescribed in Charaka Samhita specifically for enhancing intellect and memory",
+        "cultural_significance": "Named for its conch-shaped flowers (Shankha = conch), the conch being a sacred symbol in Hinduism representing divine knowledge",
+        "preparation_method": "Whole plant juice with milk and honey, or dried powder with warm milk before bed",
+        "folk_name": "Morning Glory"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Memory and cognition",
+        "treatment_description": "Enhances memory, concentration, and learning ability; used as a brain tonic for students",
+        "plant_part_used": "Whole plant",
+        "preparation": "Fresh juice or dried plant syrup with warm milk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Animal studies show significant improvement in spatial memory and passive avoidance learning"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Calms the mind, reduces mental fatigue, and alleviates anxiety and insomnia",
+        "plant_part_used": "Whole plant",
+        "preparation": "Syrup or powder taken with warm milk at bedtime",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates significant anxiolytic and tranquilizing activity in pharmacological studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine tonic, Anxiolytic",
+        "effect_on_nervous_system": "Enhances cerebral blood flow, promotes dendritic growth, calms excessive neural firing patterns",
+        "bioelectric_classification": "Synaptic enhancer and neural pacifier",
+        "traditional_description": "The foremost 'medhya' herb — said to make the intellect as sharp as a razor while keeping the mind as calm as the ocean",
+        "modern_correlation": "Shankhapushpine alkaloid reduces cortisol levels and modulates ion channel activity in hippocampal neurons",
+        "neurotransmitter_effects": "Increases acetylcholine levels, modulates GABA to reduce anxiety, reduces excess glutamate excitotoxicity"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Shankhapushpine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Nootropic, anxiolytic, and neuroprotective"
+      },
+      {
+        "compound_name": "Convolamine",
+        "compound_type": "Tropane alkaloid",
+        "biological_activity": "CNS depressant and tranquilizing activity"
+      },
+      {
+        "compound_name": "Scopoletin",
+        "compound_type": "Coumarin",
+        "biological_activity": "Antioxidant, anti-inflammatory, and anxiolytic"
+      }
+    ]
+  },
+  {
+    "common_name": "Mulethi",
+    "scientific_name": "Glycyrrhiza glabra",
+    "family": "Fabaceae",
+    "hindi_name": "Mulethi",
+    "sanskrit_name": "Yashtimadhu",
+    "regional_names": {
+      "Tamil": "Athimathuram",
+      "Telugu": "Atimadhuramu",
+      "Kannada": "Jesthamadhu",
+      "Malayalam": "Irattimadhuram"
+    },
+    "description": "A perennial legume with sweet-tasting roots, one of the most widely used herbs in both Eastern and Western herbal traditions for respiratory and digestive health.",
+    "habitat": "Sub-tropical regions, grows in deep fertile valleys with sandy soil",
+    "distribution": "Northwestern India — Jammu & Kashmir, Punjab, and cultivated areas of Gujarat and Rajasthan",
+    "parts_used": "Root, stolon",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Unani traditions",
+        "traditional_context": "Called 'Yashtimadhu' (sweet stick) in Ayurveda — one of the most frequently mentioned herbs across all ancient medical texts; used in Unani as 'Asl-us-soos'",
+        "cultural_significance": "Root chewing sticks used traditionally for oral health; integral to classical formulations like Sitopaladi Churna",
+        "preparation_method": "Root powder with honey for cough, decoction for digestive issues, or chewed directly for voice clarity",
+        "folk_name": "Licorice"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Cough",
+        "treatment_description": "Demulcent and expectorant properties soothe the throat and help expel phlegm from respiratory passages",
+        "plant_part_used": "Root",
+        "preparation": "Root decoction or powder with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Glycyrrhizin shows significant anti-tussive and expectorant activity"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Soothes gastric mucosa, reduces acid reflux, and helps heal gastric ulcers",
+        "plant_part_used": "Root",
+        "preparation": "Root powder with water before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Deglycyrrhizinated licorice (DGL) shown to be effective in treating peptic ulcers"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic, Mild adaptogen",
+        "effect_on_nervous_system": "Neuroprotective against cognitive decline, supports adrenal-brain axis communication",
+        "bioelectric_classification": "Neural nourisher",
+        "traditional_description": "Ayurveda classifies it as 'medhya' — promotes voice, complexion, and intellect simultaneously",
+        "modern_correlation": "Glabridin crosses the blood-brain barrier and shows neuroprotective effects against beta-amyloid toxicity",
+        "neurotransmitter_effects": "Modulates cholinergic system, inhibits MAO-B enzyme activity, supports dopamine preservation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Glycyrrhizin",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Anti-inflammatory, antiviral, hepatoprotective, and expectorant — 50x sweeter than sugar"
+      },
+      {
+        "compound_name": "Glabridin",
+        "compound_type": "Isoflavane",
+        "biological_activity": "Antioxidant, anti-inflammatory, skin lightening, and neuroprotective"
+      },
+      {
+        "compound_name": "Liquiritigenin",
+        "compound_type": "Flavanone",
+        "biological_activity": "Estrogenic, neuroprotective, and anti-depressant activity"
+      }
+    ]
+  },
+  {
+    "common_name": "Haritaki",
+    "scientific_name": "Terminalia chebula",
+    "family": "Combretaceae",
+    "hindi_name": "Harad",
+    "sanskrit_name": "Haritaki",
+    "regional_names": {
+      "Tamil": "Kadukkai",
+      "Telugu": "Karakkaya",
+      "Kannada": "Alalekayi",
+      "Malayalam": "Kadukka"
+    },
+    "description": "A medium to large deciduous tree bearing small ribbed fruits, called the 'King of Medicines' in Tibetan medicine and one of the three Triphala fruits.",
+    "habitat": "Deciduous forests from plains to 1500m altitude",
+    "distribution": "Throughout India — Himalayas, Western Ghats, Madhya Pradesh, Bihar, Assam",
+    "parts_used": "Fruit",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Tibetan traditions",
+        "traditional_context": "Called 'Haritaki' meaning it carries away all diseases; the most revered herb in Tibetan medicine where it is depicted in Buddha Bhaisajyaguru's hand",
+        "cultural_significance": "One of three fruits in Triphala, considered the supreme single-herb remedy in Tibetan medicine",
+        "preparation_method": "Dried fruit powder taken with warm water, honey, or ghee depending on the season",
+        "folk_name": "Chebulic Myrobalan"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Constipation",
+        "treatment_description": "Mild laxative that regulates bowel movement without causing dependence",
+        "plant_part_used": "Fruit",
+        "preparation": "Dried fruit powder with warm water at bedtime",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Chebulic acid and tannins promote healthy peristalsis and bowel regulation"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Carminative and digestive stimulant that improves nutrient absorption and reduces bloating",
+        "plant_part_used": "Fruit",
+        "preparation": "Powder with warm water after meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies confirm improved gastric emptying and digestive enzyme production"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine tonic",
+        "effect_on_nervous_system": "Supports brain tissue nourishment and detoxification of neural waste products through improved circulation",
+        "bioelectric_classification": "Neural detoxifier",
+        "traditional_description": "Described as 'medhya' and 'buddhi-vardhaka' (intellect-enhancing) in Ayurveda; said to clear 'ama' (toxins) from brain channels",
+        "modern_correlation": "Chebulagic acid and chebulinic acid show neuroprotective effects against oxidative stress in brain tissue",
+        "neurotransmitter_effects": "Antioxidant protection of cholinergic neurons, supports acetylcholine preservation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Chebulagic acid",
+        "compound_type": "Hydrolyzable tannin",
+        "biological_activity": "Antioxidant, anti-inflammatory, antiviral, and neuroprotective"
+      },
+      {
+        "compound_name": "Chebulinic acid",
+        "compound_type": "Hydrolyzable tannin",
+        "biological_activity": "Antioxidant, antidiabetic, and hepatoprotective"
+      },
+      {
+        "compound_name": "Gallic acid",
+        "compound_type": "Phenolic acid",
+        "biological_activity": "Potent antioxidant, anti-inflammatory, and antimicrobial"
+      }
+    ]
+  },
+  {
+    "common_name": "Bibhitaki",
+    "scientific_name": "Terminalia bellirica",
+    "family": "Combretaceae",
+    "hindi_name": "Baheda",
+    "sanskrit_name": "Bibhitaki",
+    "regional_names": {
+      "Tamil": "Thanrikkai",
+      "Telugu": "Tandra",
+      "Kannada": "Tare Kayi",
+      "Malayalam": "Thani"
+    },
+    "description": "A large deciduous tree with characteristic round fruits, the second of the three Triphala fruits, primarily valued for its respiratory and digestive benefits.",
+    "habitat": "Dry deciduous and mixed forests up to 1000m altitude",
+    "distribution": "Throughout India — common in Central India, Western Ghats, and lower Himalayan regions",
+    "parts_used": "Fruit, bark",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Name 'Bibhitaki' means 'the one that keeps away disease'; integral component of Triphala, the most famous Ayurvedic combination",
+        "cultural_significance": "Used in traditional Indian dice games (the fruit resembling dice); one of three sacred Triphala fruits",
+        "preparation_method": "Dried fruit powder alone or as part of Triphala churna with warm water",
+        "folk_name": "Belleric Myrobalan"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Expectorant that loosens and expels phlegm, beneficial in bronchitis and asthma",
+        "plant_part_used": "Fruit",
+        "preparation": "Fruit powder with honey for respiratory congestion",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates bronchodilatory and anti-asthmatic activity in pharmacological studies"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Astringent and digestive tonic that reduces diarrhea and improves nutrient absorption",
+        "plant_part_used": "Fruit",
+        "preparation": "Dried powder with buttermilk or warm water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Tannins provide astringent action beneficial for loose stools and malabsorption"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Supports neurological detoxification and reduces kapha-type mental heaviness",
+        "bioelectric_classification": "Neural clarifier",
+        "traditional_description": "Ayurveda describes it as reducing 'kapha' (heaviness) in the head and promoting mental lightness and clarity",
+        "modern_correlation": "Gallic acid and ellagic acid provide neuroprotective antioxidant effects on brain tissue",
+        "neurotransmitter_effects": "Indirect support through improved cerebrovascular circulation and antioxidant protection"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Bellericanin",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Antioxidant and hepatoprotective"
+      },
+      {
+        "compound_name": "Beta-sitosterol",
+        "compound_type": "Phytosterol",
+        "biological_activity": "Anti-inflammatory, cholesterol-lowering, and immunomodulatory"
+      },
+      {
+        "compound_name": "Ellagic acid",
+        "compound_type": "Polyphenol",
+        "biological_activity": "Antioxidant, anticancer, and anti-mutagenic"
+      }
+    ]
+  },
+  {
+    "common_name": "Gotu Kola",
+    "scientific_name": "Centella asiatica",
+    "family": "Apiaceae",
+    "hindi_name": "Brahma Manduki",
+    "sanskrit_name": "Mandukaparni",
+    "regional_names": {
+      "Tamil": "Vallarai",
+      "Telugu": "Saraswati Aaku",
+      "Kannada": "Vondelaga",
+      "Malayalam": "Kudakan"
+    },
+    "description": "A small creeping herb with kidney-shaped leaves found in wet areas, renowned as one of the most important brain and longevity herbs in Asian medicine systems.",
+    "habitat": "Wet, marshy, shady areas near ponds and streams",
+    "distribution": "Throughout India — Southern India, Western Ghats, and Northeastern regions",
+    "parts_used": "Whole plant, especially leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Siddha traditions",
+        "traditional_context": "One of four 'medhya rasayana' in Charaka Samhita; Siddha practitioners consider it a supreme brain food; used as a longevity herb",
+        "cultural_significance": "Said to be the herb that elephants eat for their exceptional memory; associated with Goddess Saraswati (knowledge)",
+        "preparation_method": "Fresh leaves eaten raw in salads, or leaf juice with honey; also dried powder with warm milk",
+        "folk_name": "Indian Pennywort"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Memory and cognition",
+        "treatment_description": "Enhances memory, concentration, and cognitive function; used to treat cognitive decline in elderly",
+        "plant_part_used": "Whole plant",
+        "preparation": "Fresh leaf juice or standardized extract rich in triterpenoids",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical trials show improvement in cognitive function and working memory in healthy adults"
+      },
+      {
+        "ailment": "Wound healing",
+        "treatment_description": "Promotes collagen synthesis and angiogenesis, accelerating wound healing and reducing scar formation",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf paste applied topically to wounds",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Asiaticoside and madecassoside clinically proven to accelerate wound healing and reduce scarring"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine tonic, Anxiolytic",
+        "effect_on_nervous_system": "Enhances dendrite branching, promotes synaptogenesis, and improves neural circuit efficiency",
+        "bioelectric_classification": "Synaptic enhancer and neural regenerator",
+        "traditional_description": "Called 'Mandukaparni' (frog-shaped leaf) — considered the supreme medhya herb for making the brain razor-sharp",
+        "modern_correlation": "Asiatic acid promotes neurite elongation and branching in hippocampal neurons, enhancing memory circuit formation",
+        "neurotransmitter_effects": "Increases GABA levels for calmness while enhancing cholinergic transmission for memory; modulates glutamate for neuroplasticity"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Asiaticoside",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Wound healing, neuroprotective, anxiolytic, and collagen synthesis promotion"
+      },
+      {
+        "compound_name": "Madecassoside",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Anti-inflammatory, wound healing, and neuroprotective"
+      },
+      {
+        "compound_name": "Asiatic acid",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Promotes neurite outgrowth, neuroprotective, and hepatoprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Moringa",
+    "scientific_name": "Moringa oleifera",
+    "family": "Moringaceae",
+    "hindi_name": "Sahjan",
+    "sanskrit_name": "Shigru",
+    "regional_names": {
+      "Tamil": "Murungai",
+      "Telugu": "Munaga",
+      "Kannada": "Nugge",
+      "Malayalam": "Muringa"
+    },
+    "description": "A fast-growing deciduous tree called the 'Miracle Tree' or 'Drumstick Tree', with every part being edible and medicinally valuable, extraordinarily rich in nutrients.",
+    "habitat": "Tropical and subtropical dry climates, tolerates poor soil",
+    "distribution": "Throughout India — especially South India (Tamil Nadu, Karnataka, Andhra Pradesh), also in Rajasthan and UP",
+    "parts_used": "Leaves, pods, seeds, bark, flowers, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "South Indian folk and Siddha traditions",
+        "traditional_context": "Drumstick (pod) is a staple vegetable in South Indian cuisine; Siddha medicine uses all parts for over 300 conditions",
+        "cultural_significance": "Called 'Miracle Tree' for its exceptional nutritional density; drumstick sambar is a beloved South Indian dish",
+        "preparation_method": "Leaves consumed fresh in salads or cooked; pods used in sambar and curry; leaf powder dried and stored",
+        "folk_name": "Drumstick Tree"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Malnutrition",
+        "treatment_description": "Leaves contain 7x the Vitamin C of oranges, 4x the calcium of milk, and 2x the protein of yogurt — a superfood",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaves in diet or dried leaf powder added to food",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Nutritional analysis confirms exceptional micronutrient density; used in global malnutrition programs"
+      },
+      {
+        "ailment": "Inflammation",
+        "treatment_description": "Isothiocyanates and flavonoids provide powerful anti-inflammatory effects throughout the body",
+        "plant_part_used": "Leaves, pods",
+        "preparation": "Leaf extract or fresh leaves consumed daily",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Quercetin and isothiocyanates demonstrate significant NF-kB inhibition in studies"
+      },
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Helps regulate blood sugar levels through multiple mechanisms including improved insulin sensitivity",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf powder with water, or fresh leaves in diet",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies show significant reduction in fasting blood glucose levels"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Rich nutrients support neuronal health and myelination; anti-inflammatory compounds protect brain tissue",
+        "bioelectric_classification": "Neural nourisher",
+        "traditional_description": "Siddha texts describe it as strengthening 'nerve power' and improving signal transmission in the body",
+        "modern_correlation": "High content of B-vitamins, zinc, and iron support myelin sheath integrity and neurotransmitter synthesis",
+        "neurotransmitter_effects": "Supports dopamine and serotonin synthesis through provision of precursor amino acids and cofactors"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Moringin (Isothiocyanate)",
+        "compound_type": "Glucosinolate derivative",
+        "biological_activity": "Potent anti-inflammatory, anticancer, and neuroprotective"
+      },
+      {
+        "compound_name": "Quercetin",
+        "compound_type": "Flavonoid",
+        "biological_activity": "Antioxidant, anti-inflammatory, antihypertensive, and anti-allergic"
+      },
+      {
+        "compound_name": "Chlorogenic acid",
+        "compound_type": "Phenolic acid",
+        "biological_activity": "Antidiabetic, antioxidant, and hepatoprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Curry Leaf",
+    "scientific_name": "Murraya koenigii",
+    "family": "Rutaceae",
+    "hindi_name": "Kadi Patta",
+    "sanskrit_name": "Surabhinimba",
+    "regional_names": {
+      "Tamil": "Karuveppilai",
+      "Telugu": "Karivepaku",
+      "Kannada": "Karibevu",
+      "Malayalam": "Kariveppila"
+    },
+    "description": "A small aromatic tree whose highly fragrant leaves are indispensable in South Indian cooking and possess significant medicinal properties.",
+    "habitat": "Tropical and subtropical forests, well-drained soil",
+    "distribution": "Throughout India — especially South India, also found in Himalayan foothills and deciduous forests",
+    "parts_used": "Leaves, bark, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "South Indian culinary and folk tradition",
+        "traditional_context": "Essential seasoning herb in South Indian tempering (tadka); folk medicine uses leaves for digestive complaints and diabetes",
+        "cultural_significance": "No South Indian kitchen is complete without fresh curry leaves; the tree is often grown in household gardens",
+        "preparation_method": "Fresh leaves added to cooking for flavor and medicine; raw leaves chewed on empty stomach for diabetes",
+        "folk_name": "Kadi Patta"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Carbazole alkaloids help lower blood glucose by stimulating insulin production in pancreatic beta cells",
+        "plant_part_used": "Leaves",
+        "preparation": "10-15 fresh leaves chewed on empty stomach",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Mahanimbine and related alkaloids show significant hypoglycemic activity in diabetic models"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Carminative properties reduce nausea, morning sickness, and indigestion",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaves in tempering or leaf juice with lime",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Essential oils demonstrate carminative and gastroprotective effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nootropic",
+        "effect_on_nervous_system": "Carbazole alkaloids show neuroprotective effects and may help prevent neurodegenerative conditions",
+        "bioelectric_classification": "Neural protector",
+        "traditional_description": "Folk tradition holds that daily consumption of curry leaves keeps the mind sharp in old age",
+        "modern_correlation": "Mahanimbine shows anti-cholinesterase activity, potentially beneficial in Alzheimer's-related cognitive decline",
+        "neurotransmitter_effects": "Inhibits acetylcholinesterase, preserving acetylcholine levels for memory and cognitive function"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Mahanimbine",
+        "compound_type": "Carbazole alkaloid",
+        "biological_activity": "Antidiabetic, antioxidant, anti-cholinesterase, and anticancer"
+      },
+      {
+        "compound_name": "Girinimbine",
+        "compound_type": "Carbazole alkaloid",
+        "biological_activity": "Anti-inflammatory, antimicrobial, and antitumor"
+      },
+      {
+        "compound_name": "Koenimbine",
+        "compound_type": "Carbazole alkaloid",
+        "biological_activity": "Antioxidant, hepatoprotective, and anti-inflammatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Long Pepper",
+    "scientific_name": "Piper longum",
+    "family": "Piperaceae",
+    "hindi_name": "Pipali",
+    "sanskrit_name": "Pippali",
+    "regional_names": {
+      "Tamil": "Thippili",
+      "Telugu": "Pippallu",
+      "Kannada": "Hippali",
+      "Malayalam": "Thippali"
+    },
+    "description": "A slender aromatic climber with spike-like fruits, highly valued in Ayurveda as a bioavailability enhancer and respiratory tonic.",
+    "habitat": "Tropical rainforests, shaded moist areas",
+    "distribution": "Western Ghats, Northeastern India (Assam, Meghalaya), and cultivated in South India",
+    "parts_used": "Fruit, root",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Key component of Trikatu (three pungents) formula with black pepper and ginger; used as a bio-enhancer in Ayurveda to increase the efficacy of other herbs",
+        "cultural_significance": "One of the most important spices in ancient Indian medicine; mentioned in all major Ayurvedic texts as a 'yogavahi' (catalyst)",
+        "preparation_method": "Dried fruit powder with honey for respiratory issues, or as part of Trikatu churna",
+        "folk_name": "Pippali"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Expectorant and bronchodilator that clears mucus and opens airways, especially effective in asthma",
+        "plant_part_used": "Fruit",
+        "preparation": "Dried fruit powder with honey, or milk decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Piperine and piperlongumine show significant bronchodilatory and anti-asthmatic effects"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Stimulates digestive fire (agni), improves appetite, and enhances nutrient absorption",
+        "plant_part_used": "Fruit",
+        "preparation": "Powder with warm water before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Piperine enhances bioavailability of nutrients and drugs by 30-200%"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant",
+        "effect_on_nervous_system": "Mildly stimulates the central nervous system, enhances alertness and cognitive processing speed",
+        "bioelectric_classification": "Neural stimulant and bioavailability enhancer",
+        "traditional_description": "Ayurveda describes it as 'deepana' (kindling) — it kindles the fires of digestion and also the fire of mental clarity",
+        "modern_correlation": "Piperine enhances neural signaling speed and increases bioavailability of neurotransmitter precursors crossing the blood-brain barrier",
+        "neurotransmitter_effects": "Increases serotonin and beta-endorphin levels; enhances bioavailability of various neurochemicals by inhibiting P-glycoprotein"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Piperine",
+        "compound_type": "Alkaloid (Piperidine)",
+        "biological_activity": "Bioavailability enhancer, anti-inflammatory, thermogenic, and cognitive enhancer"
+      },
+      {
+        "compound_name": "Piperlongumine",
+        "compound_type": "Amide alkaloid",
+        "biological_activity": "Anticancer, anti-inflammatory, and anti-angiogenic"
+      },
+      {
+        "compound_name": "Pipernonaline",
+        "compound_type": "Isobutylamide",
+        "biological_activity": "Insecticidal, anti-inflammatory, and analgesic"
+      }
+    ]
+  },
+  {
+    "common_name": "Guggul",
+    "scientific_name": "Commiphora wightii",
+    "family": "Burseraceae",
+    "hindi_name": "Guggul",
+    "sanskrit_name": "Guggulu",
+    "regional_names": {
+      "Tamil": "Gukkulu",
+      "Telugu": "Guggulu",
+      "Kannada": "Guggula",
+      "Malayalam": "Gulgulu"
+    },
+    "description": "A small thorny tree that produces a yellowish oleo-gum resin (guggul), used for thousands of years in Ayurveda for cholesterol and inflammatory conditions.",
+    "habitat": "Arid, rocky terrain in semi-desert regions",
+    "distribution": "Western India — Rajasthan, Gujarat, Karnataka, and parts of Maharashtra",
+    "parts_used": "Oleo-gum resin (exudate from bark)",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition (Sushruta Samhita)",
+        "traditional_context": "Sushruta described guggul for treating 'medoroga' (obesity/lipid disorders) over 2600 years ago; one of the most researched Ayurvedic drugs",
+        "cultural_significance": "The resin has been used as incense in Hindu rituals and is considered purifying; endangered due to overexploitation",
+        "preparation_method": "Purified resin (Shuddha Guggulu) processed with Triphala decoction, consumed as tablets",
+        "folk_name": "Indian Bdellium"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "High cholesterol",
+        "treatment_description": "Guggulsterones lower LDL cholesterol and triglycerides while raising HDL cholesterol",
+        "plant_part_used": "Resin",
+        "preparation": "Purified guggul tablets (Shuddha Guggulu)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Guggulsterone E and Z are potent antagonists of farnesoid X receptor, regulating cholesterol metabolism"
+      },
+      {
+        "ailment": "Joint pain",
+        "treatment_description": "Potent anti-inflammatory that reduces joint swelling and pain in arthritis",
+        "plant_part_used": "Resin",
+        "preparation": "Guggul combined with other herbs (Yogaraja Guggulu for joints)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Anti-inflammatory activity comparable to phenylbutazone in clinical trials"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Anti-inflammatory compounds reduce neuroinflammation; improves circulation to brain tissue",
+        "bioelectric_classification": "Neural anti-inflammatory",
+        "traditional_description": "Ayurveda says guggul 'lekhana' (scraping) action removes toxins from all channels including brain channels",
+        "modern_correlation": "Guggulsterones show neuroprotective effects by reducing neuroinflammation and oxidative stress in brain tissue",
+        "neurotransmitter_effects": "Indirect neuroprotection through anti-inflammatory modulation of neural tissue environment"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Guggulsterone E and Z",
+        "compound_type": "Steroid",
+        "biological_activity": "Hypolipidemic, anti-inflammatory, and thyroid-stimulating"
+      },
+      {
+        "compound_name": "Guggulipid",
+        "compound_type": "Steroid complex",
+        "biological_activity": "Cholesterol-lowering and anti-atherogenic"
+      },
+      {
+        "compound_name": "Myrrhanol A",
+        "compound_type": "Triterpene",
+        "biological_activity": "Anti-inflammatory and analgesic"
+      }
+    ]
+  },
+  {
+    "common_name": "Sarpagandha",
+    "scientific_name": "Rauvolfia serpentina",
+    "family": "Apocynaceae",
+    "hindi_name": "Sarpagandha",
+    "sanskrit_name": "Sarpagandha",
+    "regional_names": {
+      "Tamil": "Sarpagandhi",
+      "Telugu": "Patalagandhi",
+      "Kannada": "Sarpagandhi",
+      "Malayalam": "Sarpagandhi"
+    },
+    "description": "A small evergreen shrub whose roots contain reserpine, one of the first plant-derived drugs used in modern psychiatry for treating hypertension and psychosis.",
+    "habitat": "Moist deciduous forests, shaded areas with humus-rich soil",
+    "distribution": "Sub-Himalayan regions, Western Ghats, Eastern Ghats, and Northeastern India",
+    "parts_used": "Roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and tribal communities",
+        "traditional_context": "Used for centuries to treat insanity, insomnia, and snake bites; tribal healers of Chhattisgarh use root paste for hypertension",
+        "cultural_significance": "Mahatma Gandhi reportedly used it as a tranquilizer; led to the discovery of reserpine, a landmark in psychopharmacology",
+        "preparation_method": "Root powder with milk at bedtime for insomnia, or root decoction for high blood pressure",
+        "folk_name": "Indian Snakeroot"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Blood pressure",
+        "treatment_description": "Reserpine depletes catecholamine stores, producing sustained reduction in blood pressure",
+        "plant_part_used": "Root",
+        "preparation": "Root powder or standardized extract",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Reserpine was the first effective antihypertensive drug; still used in treatment-resistant hypertension"
+      },
+      {
+        "ailment": "Insomnia",
+        "treatment_description": "Sedative and tranquilizing properties induce natural sleep and reduce mental agitation",
+        "plant_part_used": "Root",
+        "preparation": "Root powder with warm milk at bedtime",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Reserpine and ajmaline show significant sedative effects through monoamine depletion"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine sedative, Anxiolytic",
+        "effect_on_nervous_system": "Depletes monoamine neurotransmitters from nerve terminals, producing profound sedation and blood pressure reduction",
+        "bioelectric_classification": "Neural depressant and bioelectric dampener",
+        "traditional_description": "Ayurveda describes it as 'nidrajnana' (sleep-inducing) — calms extreme mental agitation and restores balance to disturbed minds",
+        "modern_correlation": "Reserpine blocks VMAT2 (vesicular monoamine transporter), preventing storage of norepinephrine, serotonin, and dopamine in synaptic vesicles",
+        "neurotransmitter_effects": "Depletes norepinephrine, serotonin, and dopamine from nerve endings; this depletion reduces sympathetic tone and produces sedation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Reserpine",
+        "compound_type": "Indole alkaloid",
+        "biological_activity": "Antihypertensive, antipsychotic, and sedative — landmark drug in psychopharmacology history"
+      },
+      {
+        "compound_name": "Ajmaline",
+        "compound_type": "Indole alkaloid",
+        "biological_activity": "Antiarrhythmic, used in diagnosis and treatment of cardiac arrhythmias"
+      },
+      {
+        "compound_name": "Serpentine",
+        "compound_type": "Indole alkaloid",
+        "biological_activity": "Anticancer, sedative, and hypotensive"
+      }
+    ]
+  },
+  {
+    "common_name": "Vasaka",
+    "scientific_name": "Adhatoda vasica",
+    "family": "Acanthaceae",
+    "hindi_name": "Adusa",
+    "sanskrit_name": "Vasa",
+    "regional_names": {
+      "Tamil": "Adathoda",
+      "Telugu": "Addasaramu",
+      "Kannada": "Adasoge",
+      "Malayalam": "Adalodakam"
+    },
+    "description": "An evergreen shrub with lance-shaped leaves and white flowers streaked with purple, the primary respiratory herb in Ayurveda for all types of cough and asthma.",
+    "habitat": "Plains and lower Himalayan regions, grows in waste areas and roadsides",
+    "distribution": "Throughout India up to 1300m altitude — very common in Northern and Central India",
+    "parts_used": "Leaves, flowers, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Siddha traditions",
+        "traditional_context": "The foremost respiratory herb in Ayurveda; name 'Vasa' means 'shining/fragrant' — so effective that even animals avoid eating it and thus it grows abundantly",
+        "cultural_significance": "The drug bromhexine (a modern mucolytic) was developed from vasicine, demonstrating the validity of traditional plant knowledge",
+        "preparation_method": "Leaf juice with honey for cough, or dried leaf powder; leaf decoction for bronchitis",
+        "folk_name": "Malabar Nut"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Cough",
+        "treatment_description": "Powerful expectorant and mucolytic that thins mucus and facilitates its expulsion from airways",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaf juice with honey, or leaf decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Vasicine is the prototype for bromhexine, one of the most widely used mucolytics worldwide"
+      },
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Bronchodilator and anti-inflammatory properties effective in asthma and chronic bronchitis",
+        "plant_part_used": "Leaves, roots",
+        "preparation": "Leaf extract or powder with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Vasicine and vasicinone demonstrate significant bronchodilatory activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Vasicine has mild cholinomimetic activity, supporting parasympathetic nervous system function",
+        "bioelectric_classification": "Autonomic modulator",
+        "traditional_description": "Ayurveda uses Vasaka primarily for 'prana vayu' — the nerve force governing respiration and life energy",
+        "modern_correlation": "Vasicine structurally resembles acetylcholine and has mild cholinomimetic effects on bronchial and neural tissue",
+        "neurotransmitter_effects": "Mild cholinergic agonist activity, supporting parasympathetic bronchial smooth muscle relaxation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Vasicine",
+        "compound_type": "Quinazoline alkaloid",
+        "biological_activity": "Bronchodilator, mucolytic, expectorant — prototype for the drug bromhexine"
+      },
+      {
+        "compound_name": "Vasicinone",
+        "compound_type": "Quinazoline alkaloid",
+        "biological_activity": "Bronchodilator and smooth muscle relaxant"
+      },
+      {
+        "compound_name": "Deoxyvasicine",
+        "compound_type": "Quinazoline alkaloid",
+        "biological_activity": "Anti-inflammatory and anti-allergic"
+      }
+    ]
+  },
+  {
+    "common_name": "Punarnava",
+    "scientific_name": "Boerhavia diffusa",
+    "family": "Nyctaginaceae",
+    "hindi_name": "Punarnava",
+    "sanskrit_name": "Punarnava",
+    "regional_names": {
+      "Tamil": "Mookirattai Keerai",
+      "Telugu": "Atikamamidi",
+      "Kannada": "Kommeberu",
+      "Malayalam": "Thazhuthama"
+    },
+    "description": "A spreading creeping herb that regenerates annually from its roots, primarily valued for its powerful diuretic and kidney-protective properties.",
+    "habitat": "Wastelands, roadsides, and cultivated fields throughout tropical regions",
+    "distribution": "Throughout India in warmer regions, up to 2000m in the Himalayas",
+    "parts_used": "Whole plant, especially roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Name means 'one that renews the body' — the primary herb for edema, kidney disorders, and bodily rejuvenation in Ayurveda",
+        "cultural_significance": "Symbolizes renewal and regeneration; the plant dies in winter and regenerates from roots, reflecting its rejuvenative properties",
+        "preparation_method": "Fresh root juice or whole plant decoction for kidney and edema conditions",
+        "folk_name": "Spreading Hogweed"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Kidney disorders",
+        "treatment_description": "Powerful diuretic that reduces edema and supports kidney function without depleting electrolytes",
+        "plant_part_used": "Root, whole plant",
+        "preparation": "Root decoction or fresh plant juice",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Punarnavoside demonstrates significant diuretic and nephroprotective activity"
+      },
+      {
+        "ailment": "Inflammation",
+        "treatment_description": "Anti-inflammatory and analgesic properties reduce swelling and pain in inflammatory conditions",
+        "plant_part_used": "Whole plant",
+        "preparation": "Root powder or decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Boeravinone and punarnavine show significant anti-inflammatory activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Improves fluid balance in neural tissue, reduces intracranial pressure in edematous conditions",
+        "bioelectric_classification": "Neural fluid regulator",
+        "traditional_description": "Ayurveda says Punarnava clears 'sroto-shodhana' (channel purification) including the channels carrying nerve impulses",
+        "modern_correlation": "Diuretic action helps regulate cerebrospinal fluid pressure and reduces neural tissue edema",
+        "neurotransmitter_effects": "Indirect neural support through fluid balance regulation and anti-inflammatory protection of neural tissue"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Punarnavoside",
+        "compound_type": "Glycoside",
+        "biological_activity": "Diuretic, anti-inflammatory, and nephroprotective"
+      },
+      {
+        "compound_name": "Boeravinone",
+        "compound_type": "Rotenoid",
+        "biological_activity": "Anti-inflammatory, antifibrinolytic, and hepatoprotective"
+      },
+      {
+        "compound_name": "Punarnavine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Diuretic, anti-inflammatory, and immunomodulatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Kutki",
+    "scientific_name": "Picrorhiza kurroa",
+    "family": "Plantaginaceae",
+    "hindi_name": "Kutki",
+    "sanskrit_name": "Katuka",
+    "regional_names": {
+      "Tamil": "Katuku Rohini",
+      "Telugu": "Katuka Rohini",
+      "Kannada": "Katuka Rohini"
+    },
+    "description": "A small perennial herb from the Himalayas with intensely bitter roots, one of the most valued hepatoprotective herbs in Ayurveda.",
+    "habitat": "Alpine Himalayan meadows between 3000-5000m altitude",
+    "distribution": "Northwestern Himalayas — Kashmir, Himachal Pradesh, Uttarakhand, and Nepal border regions",
+    "parts_used": "Rhizome, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Tibetan traditions",
+        "traditional_context": "Called 'Katuka' (bitter) — the supreme liver protector in Ayurveda; endangered in the wild due to overexploitation for its valuable roots",
+        "cultural_significance": "Highly prized in Himalayan folk medicine; listed as critically endangered; conservation efforts underway",
+        "preparation_method": "Root powder with honey for liver disorders, or decoction for fever",
+        "folk_name": "Himalayan Gentian"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Liver disorders",
+        "treatment_description": "One of the most potent hepatoprotective herbs, protects liver from toxin damage and promotes regeneration",
+        "plant_part_used": "Rhizome",
+        "preparation": "Root powder with honey or warm water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Kutkin (picrosides) show hepatoprotective activity comparable to silymarin in clinical studies"
+      },
+      {
+        "ailment": "Fever",
+        "treatment_description": "Bitter tonic that reduces fever and stimulates immune response",
+        "plant_part_used": "Rhizome",
+        "preparation": "Root decoction or powder",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Anti-pyretic and immunostimulatory activity demonstrated in pharmacological studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Protects neural tissue from toxin-mediated damage through potent antioxidant and hepatoprotective actions",
+        "bioelectric_classification": "Neural detoxifier",
+        "traditional_description": "Ayurveda describes it as clearing 'pitta' toxins that cloud the mind and impair judgment",
+        "modern_correlation": "By protecting liver function, kutki ensures proper detoxification of neurotoxic metabolites from the bloodstream",
+        "neurotransmitter_effects": "Indirect neuroprotection through enhanced hepatic clearance of ammonia and other neurotoxic metabolites"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Picroside I",
+        "compound_type": "Iridoid glycoside",
+        "biological_activity": "Hepatoprotective, anti-inflammatory, immunomodulatory, and antioxidant"
+      },
+      {
+        "compound_name": "Picroside II (Kutkoside)",
+        "compound_type": "Iridoid glycoside",
+        "biological_activity": "Hepatoprotective, choleretic, and anti-asthmatic"
+      },
+      {
+        "compound_name": "Apocynin",
+        "compound_type": "Acetophenone",
+        "biological_activity": "Anti-inflammatory, NADPH oxidase inhibitor, and antioxidant"
+      }
+    ]
+  },
+  {
+    "common_name": "Chirata",
+    "scientific_name": "Swertia chirata",
+    "family": "Gentianaceae",
+    "hindi_name": "Chirayata",
+    "sanskrit_name": "Kiratatikta",
+    "regional_names": {
+      "Tamil": "Nilavembu",
+      "Telugu": "Nelavemu",
+      "Kannada": "Nelaberu"
+    },
+    "description": "An annual herb from the Himalayas known for its extreme bitterness, widely used as a fever remedy and digestive bitter tonic across Indian traditional medicine systems.",
+    "habitat": "Temperate Himalayan forests between 1200-3000m altitude",
+    "distribution": "Himalayas — Kashmir to Bhutan, at moderate to high altitudes",
+    "parts_used": "Whole plant",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and folk traditions of Himalayan communities",
+        "traditional_context": "Name 'Kiratatikta' means 'the bitter herb of the Kirata people' — an ancient Himalayan tribal community; used across all Indian medical systems",
+        "cultural_significance": "One of the most traded Himalayan medicinal plants; used by Kirata tribes for malaria and fever since ancient times",
+        "preparation_method": "Whole plant infusion or decoction in cold water overnight (cold infusion preferred to preserve bitterness)",
+        "folk_name": "Bitter Stick"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Fever",
+        "treatment_description": "Powerful bitter tonic with antipyretic properties effective against malarial and other fevers",
+        "plant_part_used": "Whole plant",
+        "preparation": "Cold infusion of dried herb overnight or decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Amarogentin and swertiamarin demonstrate antipyretic and antimalarial activity"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Bitter tonic stimulates gastric secretions, improves appetite, and corrects digestive weakness",
+        "plant_part_used": "Whole plant",
+        "preparation": "Small dose of cold infusion before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Bitter compounds stimulate bitter taste receptors that trigger digestive enzyme release"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Bitter compounds stimulate vagal nerve pathways, enhancing parasympathetic digestive function",
+        "bioelectric_classification": "Vagal nerve stimulator",
+        "traditional_description": "The intense bitterness is said to 'awaken' the body's inner intelligence and restore sensory clarity",
+        "modern_correlation": "Bitter taste receptor activation sends signals via the vagus nerve to the brainstem, modulating digestive and metabolic functions",
+        "neurotransmitter_effects": "Stimulates vagal afferent neurons, enhancing parasympathetic (rest-and-digest) nervous system activity"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Amarogentin",
+        "compound_type": "Secoiridoid glycoside",
+        "biological_activity": "One of the most bitter compounds known; hepatoprotective, antileishmanial, and anticancer"
+      },
+      {
+        "compound_name": "Swertiamarin",
+        "compound_type": "Secoiridoid glycoside",
+        "biological_activity": "Antipyretic, anti-inflammatory, antidiabetic, and hepatoprotective"
+      },
+      {
+        "compound_name": "Mangiferin",
+        "compound_type": "Xanthone",
+        "biological_activity": "Antioxidant, antidiabetic, and immunomodulatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Bael",
+    "scientific_name": "Aegle marmelos",
+    "family": "Rutaceae",
+    "hindi_name": "Bael",
+    "sanskrit_name": "Bilva",
+    "regional_names": {
+      "Tamil": "Vilvam",
+      "Telugu": "Maredu",
+      "Kannada": "Belada Hannu",
+      "Malayalam": "Koovalam"
+    },
+    "description": "A sacred deciduous tree with trifoliate leaves and hard-shelled aromatic fruits, sacred to Lord Shiva and valued for treating chronic diarrhea and dysentery.",
+    "habitat": "Dry deciduous forests, rocky and hilly areas",
+    "distribution": "Throughout India — especially common in UP, Bihar, Madhya Pradesh, and Tamil Nadu",
+    "parts_used": "Fruit (ripe and unripe), leaves, bark, root",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Hindu religious and Ayurvedic tradition",
+        "traditional_context": "Bael leaves (trifoliate) are sacred to Lord Shiva, offered in worship; Ayurveda uses unripe fruit for diarrhea and ripe fruit as a laxative",
+        "cultural_significance": "One of the most sacred trees in Hinduism; planting a Bael tree is considered equivalent to worshipping a Shiva Linga",
+        "preparation_method": "Unripe fruit pulp dried and powdered for diarrhea; ripe fruit sherbet as a cooling summer drink",
+        "folk_name": "Wood Apple"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diarrhea",
+        "treatment_description": "Unripe fruit has powerful astringent and antimicrobial properties, extremely effective in chronic diarrhea and dysentery",
+        "plant_part_used": "Unripe fruit",
+        "preparation": "Dried unripe fruit powder with buttermilk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Tannins and marmelosin demonstrate significant anti-diarrheal and antimicrobial activity"
+      },
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Leaf extract helps regulate blood sugar by improving insulin sensitivity and reducing glucose absorption",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaf juice or dried leaf powder",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Feronia-gum and leaf extracts show significant hypoglycemic activity in diabetic models"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine sedative",
+        "effect_on_nervous_system": "Leaves contain compounds with mild sedative and anxiolytic properties",
+        "bioelectric_classification": "Neural calming agent",
+        "traditional_description": "The trifoliate Bael leaf represents the three aspects of consciousness in Hindu philosophy; offers mental peace and clarity",
+        "modern_correlation": "Marmelosin and related coumarins show mild CNS depressant and anxiolytic effects in pharmacological studies",
+        "neurotransmitter_effects": "Mild GABAergic activity contributing to its calming and sleep-promoting effects"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Marmelosin",
+        "compound_type": "Coumarin",
+        "biological_activity": "Anti-diarrheal, antifungal, and mild sedative"
+      },
+      {
+        "compound_name": "Aegeline",
+        "compound_type": "Amide alkaloid",
+        "biological_activity": "Hypoglycemic, anti-obesity, and hepatoprotective"
+      },
+      {
+        "compound_name": "Skimmianine",
+        "compound_type": "Furoquinoline alkaloid",
+        "biological_activity": "Antibacterial, anti-inflammatory, and smooth muscle relaxant"
+      }
+    ]
+  },
+  {
+    "common_name": "Jatamansi",
+    "scientific_name": "Nardostachys jatamansi",
+    "family": "Caprifoliaceae",
+    "hindi_name": "Jatamansi",
+    "sanskrit_name": "Jatamansi",
+    "regional_names": {
+      "Tamil": "Jatamamsi",
+      "Telugu": "Jatamamsi",
+      "Kannada": "Jatamamsi"
+    },
+    "description": "A small aromatic perennial herb from the high Himalayas, one of the most important nervine herbs in Ayurveda, closely related to valerian.",
+    "habitat": "Alpine Himalayan meadows between 3000-5000m altitude",
+    "distribution": "High Himalayas — Uttarakhand, Himachal Pradesh, Sikkim, and Nepal border regions",
+    "parts_used": "Rhizome, roots",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and Himalayan tribal communities",
+        "traditional_context": "Called 'Jatamansi' (dreadlocked plant) due to the hair-like fibers on its rhizome; the supreme nervine herb in Ayurveda for mental disorders",
+        "cultural_significance": "The biblical 'Spikenard' used to anoint Jesus; one of the most precious aromatic herbs of the ancient world; now critically endangered",
+        "preparation_method": "Rhizome powder with warm milk for insomnia and anxiety; oil used for aromatherapy and scalp massage",
+        "folk_name": "Spikenard"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Insomnia",
+        "treatment_description": "Potent sedative that promotes natural, restful sleep without morning grogginess",
+        "plant_part_used": "Rhizome",
+        "preparation": "Rhizome powder with warm milk at bedtime",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Jatamansone and nardostachysin demonstrate significant sedative and sleep-promoting activity"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Powerful anxiolytic and antidepressant properties that calm the mind and stabilize mood",
+        "plant_part_used": "Rhizome",
+        "preparation": "Rhizome powder or oil preparation",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Increases GABA, serotonin, and dopamine levels in the brain in pharmacological studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine sedative, Nervine tonic, Anxiolytic",
+        "effect_on_nervous_system": "Calms overactive neural circuits, reduces neural excitability, and promotes regeneration of neural tissue",
+        "bioelectric_classification": "Neural sedative and bioelectric stabilizer",
+        "traditional_description": "The supreme 'medhya' herb for disturbed minds — Ayurveda prescribes it for insanity, epilepsy, and all mental imbalances",
+        "modern_correlation": "Jatamansone reduces kindling in epileptic models, stabilizes neuronal membrane potentials, and enhances GABAergic inhibition",
+        "neurotransmitter_effects": "Increases GABA levels (major inhibitory neurotransmitter), elevates serotonin and dopamine, reduces norepinephrine excess"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Jatamansone (Valeranone)",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "Sedative, anticonvulsant, antidepressant, and neuroprotective"
+      },
+      {
+        "compound_name": "Nardostachysin",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "Neuroprotective, anti-ischemic, and antidepressant"
+      },
+      {
+        "compound_name": "Acaciin",
+        "compound_type": "Flavonoid glycoside",
+        "biological_activity": "Anticonvulsant, sedative, and antispasmodic"
+      }
+    ]
+  },
+  {
+    "common_name": "Kalmegh",
+    "scientific_name": "Andrographis paniculata",
+    "family": "Acanthaceae",
+    "hindi_name": "Kalmegh",
+    "sanskrit_name": "Bhunimba",
+    "regional_names": {
+      "Tamil": "Nilavembu",
+      "Telugu": "Nelavemu",
+      "Kannada": "Nelaberu",
+      "Malayalam": "Kiriyathu"
+    },
+    "description": "An erect annual herb with extreme bitterness, known as 'King of Bitters' and widely used across Asia for fever, liver protection, and immune support.",
+    "habitat": "Plains and hilly areas, moist shaded habitats",
+    "distribution": "Throughout India — Tamil Nadu, Karnataka, Kerala, Madhya Pradesh, and Northeastern states",
+    "parts_used": "Whole plant, especially leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Siddha, and Southeast Asian traditions",
+        "traditional_context": "Called 'Bhunimba' (ground neem) due to its similar bitterness; used in Siddha medicine as 'Nilavembu Kudineer' for epidemic fevers",
+        "cultural_significance": "During dengue and chikungunya outbreaks, the Tamil Nadu government distributes Nilavembu Kudineer widely; called the 'Indian Echinacea'",
+        "preparation_method": "Dried leaf powder or fresh juice for fever; part of the famous Nilavembu Kudineer formula",
+        "folk_name": "King of Bitters"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Fever",
+        "treatment_description": "Potent antipyretic and immune stimulant effective against viral fevers including dengue and chikungunya",
+        "plant_part_used": "Whole plant",
+        "preparation": "Leaf decoction or Nilavembu Kudineer formula",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Andrographolide demonstrates significant antipyretic, antiviral, and immunostimulatory activity"
+      },
+      {
+        "ailment": "Liver disorders",
+        "treatment_description": "Protects liver cells from toxin damage and promotes liver cell regeneration",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf powder with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Andrographolide shows hepatoprotective activity comparable to silymarin"
+      },
+      {
+        "ailment": "Infection",
+        "treatment_description": "Broad-spectrum antimicrobial and antiviral properties help fight various infections",
+        "plant_part_used": "Whole plant",
+        "preparation": "Decoction or powder",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Andrographolide inhibits viral replication and enhances innate immune response"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Protects neural tissue from inflammation-mediated damage during infections",
+        "bioelectric_classification": "Neural protector",
+        "traditional_description": "Bitterness is said to 'sharpen' the senses and clear mental fog caused by fever and infection",
+        "modern_correlation": "Andrographolide crosses the blood-brain barrier and reduces neuroinflammation in animal models of neurological infection",
+        "neurotransmitter_effects": "Indirect neuroprotection through reduction of pro-inflammatory cytokines (TNF-alpha, IL-6) that impair neural function"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Andrographolide",
+        "compound_type": "Diterpenoid lactone",
+        "biological_activity": "Anti-inflammatory, antiviral, hepatoprotective, anticancer, and immunostimulatory"
+      },
+      {
+        "compound_name": "Neoandrographolide",
+        "compound_type": "Diterpenoid glycoside",
+        "biological_activity": "Anti-inflammatory, antipyretic, and hepatoprotective"
+      },
+      {
+        "compound_name": "Andrographiside",
+        "compound_type": "Diterpenoid glycoside",
+        "biological_activity": "Hepatoprotective and antioxidant"
+      }
+    ]
+  },
+  {
+    "common_name": "Manjistha",
+    "scientific_name": "Rubia cordifolia",
+    "family": "Rubiaceae",
+    "hindi_name": "Manjith",
+    "sanskrit_name": "Manjistha",
+    "regional_names": {
+      "Tamil": "Manjitti",
+      "Telugu": "Tamravalli",
+      "Kannada": "Manjistha",
+      "Malayalam": "Manchatti"
+    },
+    "description": "A perennial climbing herb with reddish roots that yield a natural dye, the foremost blood-purifying and skin-clarifying herb in Ayurveda.",
+    "habitat": "Hilly areas, forests, and along streams from 1500-3000m",
+    "distribution": "Northwestern Himalayas, Nilgiri Hills, and other mountainous regions of India",
+    "parts_used": "Root, stem",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "The premier 'rakta shodhaka' (blood purifier) in Ayurveda; root has been used as a textile dye (Indian madder) for thousands of years",
+        "cultural_significance": "Root dye was used to color the robes of Buddhist monks; one of the oldest known plant dyes in Indian textile history",
+        "preparation_method": "Root powder with honey or warm water for blood purification; paste applied for skin conditions",
+        "folk_name": "Indian Madder"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Purifies blood, removes toxins, and treats acne, eczema, psoriasis, and pigmentation disorders",
+        "plant_part_used": "Root",
+        "preparation": "Root powder with honey internally; root paste applied topically",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Rubiadin and purpurin demonstrate significant anti-acne, antioxidant, and skin-lightening activity"
+      },
+      {
+        "ailment": "Inflammation",
+        "treatment_description": "Anti-inflammatory properties help reduce chronic inflammation and lymphatic congestion",
+        "plant_part_used": "Root",
+        "preparation": "Root decoction or powder",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Multiple compounds show significant NF-kB inhibition and anti-inflammatory effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Improves microcirculation to brain tissue, supporting neural nutrition and waste removal",
+        "bioelectric_classification": "Neural circulation enhancer",
+        "traditional_description": "Ayurveda says Manjistha clears 'pitta' toxins from blood and lymph, indirectly improving mental clarity and reducing irritability",
+        "modern_correlation": "Improved blood quality and reduced systemic inflammation support healthier neural tissue perfusion",
+        "neurotransmitter_effects": "Indirect neural benefit through improved blood purity and reduced circulating inflammatory mediators"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Rubiadin",
+        "compound_type": "Anthraquinone",
+        "biological_activity": "Anti-inflammatory, antimicrobial, and hepatoprotective"
+      },
+      {
+        "compound_name": "Purpurin",
+        "compound_type": "Anthraquinone",
+        "biological_activity": "Antioxidant, antimicrobial, and natural dye"
+      },
+      {
+        "compound_name": "Manjisthin",
+        "compound_type": "Anthraquinone",
+        "biological_activity": "Blood-purifying, anti-acne, and anti-inflammatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Gokshura",
+    "scientific_name": "Tribulus terrestris",
+    "family": "Zygophyllaceae",
+    "hindi_name": "Gokhru",
+    "sanskrit_name": "Gokshura",
+    "regional_names": {
+      "Tamil": "Nerinjil",
+      "Telugu": "Palleru",
+      "Kannada": "Neggilamullu",
+      "Malayalam": "Nerinjil"
+    },
+    "description": "A creeping annual herb with spiny fruits, widely used in Ayurveda for urinary tract health, reproductive vitality, and as a natural diuretic.",
+    "habitat": "Sandy, dry waste grounds and roadsides",
+    "distribution": "Throughout India — especially common in Rajasthan, Gujarat, and South Indian plains",
+    "parts_used": "Fruit, root, whole plant",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "Name means 'cow's hoof' (the spiny fruit resembles a hoof print); primary herb for urinary and reproductive health in Ayurveda",
+        "cultural_significance": "Despite its painful thorns, highly valued in Indian folk medicine; fruits collected by rural communities as a source of income",
+        "preparation_method": "Dried fruit powder with warm water or milk; also used as Gokshuradi Guggulu formulation",
+        "folk_name": "Puncture Vine"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Kidney disorders",
+        "treatment_description": "Natural diuretic that helps dissolve kidney stones and supports healthy urinary function",
+        "plant_part_used": "Fruit",
+        "preparation": "Fruit powder decoction or powder with water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Protodioscin and related saponins demonstrate significant lithotriptic and diuretic activity"
+      },
+      {
+        "ailment": "Reproductive health",
+        "treatment_description": "Supports reproductive vitality and hormonal balance in both men and women",
+        "plant_part_used": "Fruit",
+        "preparation": "Fruit powder with warm milk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Steroidal saponins show evidence of supporting testosterone and reproductive hormone levels"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Supports vitality and reduces fatigue through adaptogenic mechanisms",
+        "bioelectric_classification": "Vitality enhancer",
+        "traditional_description": "Described as 'balya' (strength-giving) and 'vajikara' (aphrodisiac) — strengthens overall nerve force and vitality",
+        "modern_correlation": "Steroidal saponins may support neuroendocrine function and reduce fatigue through hormonal optimization",
+        "neurotransmitter_effects": "Indirect support of neural energy through improved hormonal milieu and reduced oxidative stress"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Protodioscin",
+        "compound_type": "Steroidal saponin",
+        "biological_activity": "Aphrodisiac, diuretic, and hormonal modulator"
+      },
+      {
+        "compound_name": "Terrestrosin",
+        "compound_type": "Furostanol saponin",
+        "biological_activity": "Antidiabetic, diuretic, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Tribulosin",
+        "compound_type": "Steroidal glycoside",
+        "biological_activity": "Cardioprotective and smooth muscle relaxant"
+      }
+    ]
+  },
+  {
+    "common_name": "Vidanga",
+    "scientific_name": "Embelia ribes",
+    "family": "Primulaceae",
+    "hindi_name": "Vidang",
+    "sanskrit_name": "Vidanga",
+    "regional_names": {
+      "Tamil": "Vayuvilanga",
+      "Telugu": "Vayuvidangalu",
+      "Kannada": "Vayu Vilanga"
+    },
+    "description": "A large climbing shrub with small reddish-brown berries, the primary antiparasitic herb in Ayurveda, also valued for its digestive and metabolic benefits.",
+    "habitat": "Evergreen and semi-evergreen forests, up to 1500m altitude",
+    "distribution": "Western Ghats, Central India, Northeastern India, and lower Himalayas",
+    "parts_used": "Fruit, root",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "The foremost 'krimighna' (worm-destroying) herb in Ayurveda; Charaka Samhita lists it as the best single herb for intestinal parasites",
+        "cultural_significance": "Used in traditional Indian medicine for over 3000 years; fruits are commonly available in Ayurvedic pharmacies",
+        "preparation_method": "Dried fruit powder with honey on empty stomach for parasites; combined with Vidangarishta for chronic use",
+        "folk_name": "False Black Pepper"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Parasitic infection",
+        "treatment_description": "Potent anthelmintic that expels intestinal worms and parasites",
+        "plant_part_used": "Fruit",
+        "preparation": "Dried fruit powder with honey on empty stomach",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Embelin demonstrates significant anthelmintic activity against various intestinal parasites"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Carminative and digestive stimulant that improves metabolism and reduces bloating",
+        "plant_part_used": "Fruit",
+        "preparation": "Fruit powder with warm water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Embelin shows prokinetic and digestive enzyme-stimulating activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Antioxidant protection of neural tissue; mild cognitive enhancing effects",
+        "bioelectric_classification": "Neural antioxidant",
+        "traditional_description": "Ayurveda describes it as 'medhya' — improving intellect through purification of digestive channels that nourish the brain",
+        "modern_correlation": "Embelin shows antioxidant and anti-inflammatory effects that protect neural tissue from oxidative damage",
+        "neurotransmitter_effects": "Antioxidant protection of neurotransmitter synthesis pathways"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Embelin",
+        "compound_type": "Hydroxybenzoquinone",
+        "biological_activity": "Anthelmintic, anti-inflammatory, antioxidant, and anticancer"
+      },
+      {
+        "compound_name": "Vilangin",
+        "compound_type": "Dimer of embelin",
+        "biological_activity": "Antifertility, antimicrobial, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Christembine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Smooth muscle relaxant and mild analgesic"
+      }
+    ]
+  },
+  {
+    "common_name": "Aparajita",
+    "scientific_name": "Clitoria ternatea",
+    "family": "Fabaceae",
+    "hindi_name": "Aparajita",
+    "sanskrit_name": "Aparajita",
+    "regional_names": {
+      "Tamil": "Sangu Pushpam",
+      "Telugu": "Dintena",
+      "Kannada": "Shankhapushpi Gida",
+      "Malayalam": "Sankhupushpam"
+    },
+    "description": "A perennial climbing vine with strikingly beautiful deep blue flowers, used as a brain tonic and natural food colorant, gaining worldwide popularity as butterfly pea tea.",
+    "habitat": "Tropical gardens, roadsides, and hedgerows",
+    "distribution": "Throughout India — especially in tropical and coastal regions",
+    "parts_used": "Flowers, roots, seeds, leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and folk medicine",
+        "traditional_context": "Named 'Aparajita' (the unconquered one) — considered a Medhya Rasayana; flowers used as natural food dye and brain tonic",
+        "cultural_significance": "Sacred to Goddess Durga; blue flowers used in puja rituals; gaining global popularity as butterfly pea flower tea",
+        "preparation_method": "Flowers steeped as tea (changes color with pH); root powder with milk for memory; flower extract as food coloring",
+        "folk_name": "Butterfly Pea"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Memory and cognition",
+        "treatment_description": "Enhances memory, learning ability, and cognitive function through acetylcholine modulation",
+        "plant_part_used": "Root, flowers",
+        "preparation": "Root powder with warm milk; flower tea",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Increases acetylcholine levels in hippocampus; improves memory in animal models of amnesia"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Anxiolytic and antidepressant properties help reduce stress and improve mood",
+        "plant_part_used": "Flowers, roots",
+        "preparation": "Flower tea or root extract",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates significant anxiolytic activity comparable to diazepam in pharmacological studies"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine tonic, Anxiolytic",
+        "effect_on_nervous_system": "Enhances acetylcholine levels in the brain, promotes neurogenesis and improves synaptic plasticity",
+        "bioelectric_classification": "Synaptic enhancer and neural regenerator",
+        "traditional_description": "The unconquered herb for the mind — Ayurveda says it enhances all aspects of 'medhya' (intellect, memory, creativity)",
+        "modern_correlation": "Anthocyanins (delphinidin) cross the blood-brain barrier and show neuroprotective and neurogenesis-promoting effects",
+        "neurotransmitter_effects": "Enhances acetylcholine (anti-cholinesterase activity), modulates GABA for anxiety reduction, supports dopamine pathways"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Delphinidin-3,5-glucoside (Ternatins)",
+        "compound_type": "Anthocyanin",
+        "biological_activity": "Powerful antioxidant, neuroprotective, natural blue dye, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Taraxerol",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Anti-inflammatory, analgesic, and anxiolytic"
+      },
+      {
+        "compound_name": "Cliotide",
+        "compound_type": "Cyclotide peptide",
+        "biological_activity": "Antimicrobial, insecticidal, and cytotoxic"
+      }
+    ]
+  },
+  {
+    "common_name": "Palash",
+    "scientific_name": "Butea monosperma",
+    "family": "Fabaceae",
+    "hindi_name": "Palash",
+    "sanskrit_name": "Palasha",
+    "regional_names": {
+      "Tamil": "Purasu",
+      "Telugu": "Moduga",
+      "Kannada": "Muttuga",
+      "Malayalam": "Plasu"
+    },
+    "description": "A medium-sized deciduous tree with brilliant orange-red flowers that create a spectacular display, known as the 'Flame of the Forest' and used for skin diseases and parasites.",
+    "habitat": "Dry and moist deciduous forests, plains and lower hills",
+    "distribution": "Throughout India except arid western regions — especially common in Central and Eastern India",
+    "parts_used": "Flowers, seeds, bark, leaves, gum",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Hindu religious and tribal traditions",
+        "traditional_context": "Flowers yield natural orange-red dye used for Holi celebrations; seeds used as anthelmintic; gum (Kamarkas) used for strengthening",
+        "cultural_significance": "Called 'Flame of the Forest'; flowers are central to Holi festival preparations; bark used in sacred Vedic fire rituals",
+        "preparation_method": "Flower decoction for skin; seed powder for parasites; bark decoction for diarrhea; gum (Kamarkas) boiled in milk as tonic",
+        "folk_name": "Flame of the Forest"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Flower and bark preparations treat various skin conditions including ringworm and eczema",
+        "plant_part_used": "Flowers, bark",
+        "preparation": "Flower paste or bark decoction applied topically",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Butrin and other flavonoids demonstrate antifungal and anti-dermatophytic activity"
+      },
+      {
+        "ailment": "Parasitic infection",
+        "treatment_description": "Seeds are a powerful antiparasitic, especially effective against intestinal roundworms",
+        "plant_part_used": "Seeds",
+        "preparation": "Seed powder with honey on empty stomach",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Palasonin has potent anthelmintic activity against Ascaris"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Flavonoid compounds provide antioxidant protection to neural tissue",
+        "bioelectric_classification": "Neural antioxidant",
+        "traditional_description": "The flowers are associated with spiritual purification and the burning away of mental impurities in Vedic tradition",
+        "modern_correlation": "Butein and butrin flavonoids show neuroprotective antioxidant effects in preliminary studies",
+        "neurotransmitter_effects": "Antioxidant protection of catecholamine neurotransmitter pathways"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Palasonin",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Potent anthelmintic, particularly effective against roundworms"
+      },
+      {
+        "compound_name": "Butrin",
+        "compound_type": "Chalcone (Flavonoid)",
+        "biological_activity": "Antifungal, hepatoprotective, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Butein",
+        "compound_type": "Chalcone (Flavonoid)",
+        "biological_activity": "Antioxidant, anti-inflammatory, and anticancer"
+      }
+    ]
+  },
+  {
+    "common_name": "Lodhra",
+    "scientific_name": "Symplocos racemosa",
+    "family": "Symplocaceae",
+    "hindi_name": "Lodh Pathani",
+    "sanskrit_name": "Lodhra",
+    "regional_names": {
+      "Tamil": "Vellilothram",
+      "Telugu": "Lodhuga",
+      "Kannada": "Lodhra",
+      "Malayalam": "Pachotti"
+    },
+    "description": "An evergreen tree with fragrant white flowers and astringent bark, one of the most important herbs in Ayurveda for female reproductive health and bleeding disorders.",
+    "habitat": "Evergreen and semi-evergreen forests in hilly areas",
+    "distribution": "Eastern Himalayas, Western Ghats, and hill forests of Central and Southern India",
+    "parts_used": "Bark",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition",
+        "traditional_context": "The primary 'stambhana' (astringent/hemostatic) herb in Ayurveda; specifically indicated for excessive menstrual bleeding and leucorrhea",
+        "cultural_significance": "Bark was historically used as a natural mordant in textile dyeing; important in women's health traditions of India",
+        "preparation_method": "Bark powder with rice water for menstrual disorders; bark decoction for skin conditions",
+        "folk_name": "Lodh Tree"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Reproductive health",
+        "treatment_description": "Powerful astringent that controls excessive menstrual bleeding and treats leucorrhea",
+        "plant_part_used": "Bark",
+        "preparation": "Bark powder with rice water or honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Loturine and symplocosine demonstrate uterine tonic and hemostatic activity"
+      },
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Astringent bark improves skin complexion and treats acne and pigmentation",
+        "plant_part_used": "Bark",
+        "preparation": "Bark powder paste applied as face pack",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Tannins and flavonoids show astringent, anti-acne, and skin-brightening effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Astringent compounds help stabilize nerve tissue and reduce excessive neural discharge",
+        "bioelectric_classification": "Bioelectric stabilizer",
+        "traditional_description": "Ayurveda describes Lodhra as reducing 'kapha' and 'pitta' excess — stabilizing both fluid and heat-related imbalances in the body and mind",
+        "modern_correlation": "Tannin-rich astringent compounds may help stabilize neural membrane integrity and reduce excess leakage currents",
+        "neurotransmitter_effects": "Mild tannin-mediated stabilization of neuronal membrane permeability"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Loturine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Uterine tonic, hemostatic, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Symplocosine",
+        "compound_type": "Alkaloid",
+        "biological_activity": "Astringent, antimicrobial, and wound healing"
+      },
+      {
+        "compound_name": "Ellagic acid",
+        "compound_type": "Polyphenol",
+        "biological_activity": "Antioxidant, anticancer, and skin-brightening"
+      }
+    ]
+  },
+  {
+    "common_name": "Jamun",
+    "scientific_name": "Syzygium cumini",
+    "family": "Myrtaceae",
+    "hindi_name": "Jamun",
+    "sanskrit_name": "Jambu",
+    "regional_names": {
+      "Tamil": "Naval Pazham",
+      "Telugu": "Neredu",
+      "Kannada": "Nerale",
+      "Malayalam": "Njaval"
+    },
+    "description": "A large evergreen tropical tree with dark purple fruits, one of the most important antidiabetic plants in Indian folk and Ayurvedic traditions.",
+    "habitat": "Tropical and subtropical forests, river banks, moist areas",
+    "distribution": "Throughout India — very common in all states; widely cultivated",
+    "parts_used": "Fruit, seeds, bark, leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and Unani traditions",
+        "traditional_context": "One of the most widely used antidiabetic remedies in Indian folk medicine; seeds are the most valued part for blood sugar control",
+        "cultural_significance": "Deeply woven into Indian summer culture; considered auspicious; Lord Krishna is described as having Jamun-colored skin",
+        "preparation_method": "Seed powder with water for diabetes; ripe fruit eaten fresh; bark decoction for sore throat",
+        "folk_name": "Java Plum"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Seed extract reduces blood sugar levels by enhancing insulin secretion and sensitivity",
+        "plant_part_used": "Seeds",
+        "preparation": "Dried seed powder with water twice daily",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Jamboline and jambosine demonstrate significant hypoglycemic activity in clinical studies"
+      },
+      {
+        "ailment": "Diarrhea",
+        "treatment_description": "Astringent bark and fruit have anti-diarrheal properties",
+        "plant_part_used": "Bark, fruit",
+        "preparation": "Bark decoction or unripe fruit consumption",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "High tannin content provides astringent anti-diarrheal action"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Antioxidant anthocyanins in fruit protect neural tissue from glycation-mediated damage in diabetic conditions",
+        "bioelectric_classification": "Neural glycoprotector",
+        "traditional_description": "Jamun is said to reduce 'prameha' (diabetes) which in Ayurveda is associated with mental dullness and fatigue",
+        "modern_correlation": "Anthocyanins reduce advanced glycation end-products (AGEs) that damage neural proteins and impair neural function in diabetics",
+        "neurotransmitter_effects": "Protection of neural tissue from hyperglycemia-induced oxidative damage and AGE formation"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Jamboline",
+        "compound_type": "Glycoside",
+        "biological_activity": "Hypoglycemic — reduces blood sugar by potentiating insulin action"
+      },
+      {
+        "compound_name": "Anthocyanins (Delphinidin, Malvidin)",
+        "compound_type": "Flavonoid",
+        "biological_activity": "Antioxidant, anti-inflammatory, antidiabetic, and neuroprotective"
+      },
+      {
+        "compound_name": "Ellagic acid",
+        "compound_type": "Polyphenol",
+        "biological_activity": "Antioxidant, anticancer, and cardioprotective"
+      }
+    ]
+  },
+  {
+    "common_name": "Karela",
+    "scientific_name": "Momordica charantia",
+    "family": "Cucurbitaceae",
+    "hindi_name": "Karela",
+    "sanskrit_name": "Karavellaka",
+    "regional_names": {
+      "Tamil": "Pakal",
+      "Telugu": "Kakarakaya",
+      "Kannada": "Hagalkayi",
+      "Malayalam": "Kaippavalli"
+    },
+    "description": "A tropical vine producing warty, bitter fruits that are widely consumed as a vegetable and medicine, considered the most potent plant-based antidiabetic in folk medicine.",
+    "habitat": "Tropical and subtropical regions, cultivated in gardens and fields",
+    "distribution": "Throughout India — widely cultivated as a vegetable crop in all states",
+    "parts_used": "Fruit, leaves, seeds",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Pan-Indian culinary and folk tradition",
+        "traditional_context": "One of the most commonly consumed bitter vegetables; folk saying: 'Karela bitter to the tongue but sweet to health'; universal diabetic remedy in rural India",
+        "cultural_significance": "Despite its bitterness, integral to Indian cuisine across all regions; considered a symbol of health discipline",
+        "preparation_method": "Cooked as vegetable (stir-fried with spices to reduce bitterness); fresh juice for diabetes; dried slices as snack",
+        "folk_name": "Bitter Gourd"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Contains insulin-like peptides and compounds that reduce blood glucose through multiple pathways",
+        "plant_part_used": "Fruit",
+        "preparation": "Fresh juice on empty stomach or cooked in diet",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Charantin and polypeptide-p show insulin-mimetic activity; multiple clinical trials confirm hypoglycemic effects"
+      },
+      {
+        "ailment": "Immunity",
+        "treatment_description": "Rich in Vitamin C and antioxidants that boost immune function and fight infections",
+        "plant_part_used": "Fruit",
+        "preparation": "Regular consumption in diet",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Demonstrates antiviral activity against multiple viruses including HIV in vitro"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Protects neural tissue from hyperglycemia-induced damage; supports healthy neural metabolism",
+        "bioelectric_classification": "Neural metabolic protector",
+        "traditional_description": "Ayurveda says the bitterness 'clears the channels' including the subtle channels carrying sensory and motor impulses",
+        "modern_correlation": "Charantin and momordicin protect neurons from glucose-mediated oxidative stress and glycation damage",
+        "neurotransmitter_effects": "Protects against diabetic neuropathy by reducing oxidative stress on peripheral and central neurons"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Charantin",
+        "compound_type": "Steroidal saponin",
+        "biological_activity": "Hypoglycemic — mimics insulin action on glucose metabolism"
+      },
+      {
+        "compound_name": "Polypeptide-p",
+        "compound_type": "Insulin-like peptide",
+        "biological_activity": "Insulin-mimetic that directly lowers blood glucose levels"
+      },
+      {
+        "compound_name": "Momordicin",
+        "compound_type": "Triterpenoid",
+        "biological_activity": "Bitter principle; antidiabetic, antioxidant, and anti-inflammatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Methi",
+    "scientific_name": "Trigonella foenum-graecum",
+    "family": "Fabaceae",
+    "hindi_name": "Methi",
+    "sanskrit_name": "Methika",
+    "regional_names": {
+      "Tamil": "Venthayam",
+      "Telugu": "Menthulu",
+      "Kannada": "Menthya",
+      "Malayalam": "Uluva"
+    },
+    "description": "An annual herb with trifoliate leaves and aromatic seeds, one of the oldest cultivated medicinal plants, used as both a spice and medicine across India.",
+    "habitat": "Cultivated crop in temperate and semi-arid climates",
+    "distribution": "Throughout India — major producer globally; cultivated in Rajasthan, Gujarat, MP, UP",
+    "parts_used": "Seeds, leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Unani, and folk traditions",
+        "traditional_context": "Seeds used in traditional cooking and medicine for over 4000 years; Unani medicine uses it extensively as 'Hulba' for debility and diabetes",
+        "cultural_significance": "Methi seeds and leaves are culinary staples across India; seeds soaked overnight are a universal home remedy for diabetes",
+        "preparation_method": "Seeds soaked overnight and consumed on empty stomach for diabetes; leaves cooked as vegetable; seeds used in tempering",
+        "folk_name": "Fenugreek"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Galactomannan fiber slows glucose absorption; 4-hydroxyisoleucine stimulates insulin secretion",
+        "plant_part_used": "Seeds",
+        "preparation": "Soaked seeds consumed on empty stomach or seed powder with water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Multiple clinical trials show significant reduction in fasting blood glucose and HbA1c levels"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Mucilaginous fiber soothes digestive tract and relieves constipation",
+        "plant_part_used": "Seeds",
+        "preparation": "Soaked seeds consumed with water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Soluble fiber content demonstrates significant prebiotic and laxative effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Contains choline and trigonelline which support neural tissue health and neurotransmitter synthesis",
+        "bioelectric_classification": "Neural nutrient provider",
+        "traditional_description": "Ayurveda describes it as 'balya' and 'brimhana' — nourishing and strengthening to all tissues including nerve tissue",
+        "modern_correlation": "Trigonelline shows neuroprotective effects against beta-amyloid toxicity in Alzheimer's models; choline is an acetylcholine precursor",
+        "neurotransmitter_effects": "Provides choline for acetylcholine synthesis; trigonelline supports nerve regeneration and reduces neurodegeneration"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "4-Hydroxyisoleucine",
+        "compound_type": "Amino acid derivative",
+        "biological_activity": "Stimulates insulin secretion from pancreatic beta cells in a glucose-dependent manner"
+      },
+      {
+        "compound_name": "Trigonelline",
+        "compound_type": "Pyridine alkaloid",
+        "biological_activity": "Hypoglycemic, neuroprotective, and antimicrobial"
+      },
+      {
+        "compound_name": "Diosgenin",
+        "compound_type": "Steroidal saponin",
+        "biological_activity": "Anti-inflammatory, anticancer, estrogenic — precursor for steroid drug synthesis"
+      }
+    ]
+  },
+  {
+    "common_name": "Ajwain",
+    "scientific_name": "Trachyspermum ammi",
+    "family": "Apiaceae",
+    "hindi_name": "Ajwain",
+    "sanskrit_name": "Yavani",
+    "regional_names": {
+      "Tamil": "Omam",
+      "Telugu": "Vamu",
+      "Kannada": "Oma",
+      "Malayalam": "Ayamodakam"
+    },
+    "description": "An annual herb with small aromatic seeds rich in thymol, one of the most commonly used digestive spices in every Indian kitchen.",
+    "habitat": "Cultivated in arid and semi-arid regions with well-drained soil",
+    "distribution": "Cultivated in Rajasthan, Gujarat, Madhya Pradesh, Uttar Pradesh, and Maharashtra",
+    "parts_used": "Seeds (fruits)",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Pan-Indian folk tradition",
+        "traditional_context": "The universal Indian digestive remedy — no Indian grandmother's medicine cabinet is without ajwain; given to infants for colic",
+        "cultural_significance": "Essential spice in Indian flatbreads (parathas), snacks, and traditional medicine; first medicine given to newborns in many communities",
+        "preparation_method": "Seeds chewed directly after meals for digestion; boiled in water for colic; ajwain water given to nursing mothers",
+        "folk_name": "Carom Seeds"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Thymol and other volatile oils stimulate digestive enzymes, relieve gas, bloating, and indigestion",
+        "plant_part_used": "Seeds",
+        "preparation": "Seeds chewed directly or boiled in water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Thymol stimulates gastric acid and digestive enzyme secretion; shows significant carminative activity"
+      },
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Thymol vapors decongest nasal passages and relieve cold and cough",
+        "plant_part_used": "Seeds",
+        "preparation": "Seeds crushed and inhaled, or boiled in water for steam inhalation",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Thymol has significant antimicrobial and bronchodilatory properties"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant",
+        "effect_on_nervous_system": "Thymol mildly stimulates the central nervous system, increases alertness and digestive nerve reflexes",
+        "bioelectric_classification": "Neural stimulant",
+        "traditional_description": "Ayurveda describes it as 'deepana' (kindling digestive fire) — the aromatic quality stimulates all senses and neural reflexes",
+        "modern_correlation": "Thymol activates TRPA1 ion channels on sensory neurons, enhancing neural signaling in the digestive tract",
+        "neurotransmitter_effects": "Activates sensory nerve endings through TRPA1 channels; mild sympathomimetic arousal effect"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Thymol",
+        "compound_type": "Monoterpene phenol",
+        "biological_activity": "Antimicrobial, antifungal, carminative, and antispasmodic"
+      },
+      {
+        "compound_name": "Carvacrol",
+        "compound_type": "Monoterpene phenol",
+        "biological_activity": "Antimicrobial, anti-inflammatory, and antioxidant"
+      },
+      {
+        "compound_name": "Cymene",
+        "compound_type": "Monoterpene",
+        "biological_activity": "Analgesic, anti-inflammatory, and antioxidant"
+      }
+    ]
+  },
+  {
+    "common_name": "Dalchini",
+    "scientific_name": "Cinnamomum verum",
+    "family": "Lauraceae",
+    "hindi_name": "Dalchini",
+    "sanskrit_name": "Tvak",
+    "regional_names": {
+      "Tamil": "Pattai",
+      "Telugu": "Dalchina Chekka",
+      "Kannada": "Dalchini",
+      "Malayalam": "Karuvapatta"
+    },
+    "description": "An evergreen tree whose dried inner bark is one of the world's oldest and most valued spices, with powerful antidiabetic and antimicrobial properties.",
+    "habitat": "Tropical evergreen forests with heavy rainfall",
+    "distribution": "Kerala, Tamil Nadu, Karnataka; also cultivated in Northeastern India",
+    "parts_used": "Bark, essential oil",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Siddha, and Unani traditions",
+        "traditional_context": "One of the oldest traded spices from India; used in all three traditional Indian medical systems for digestive, respiratory, and metabolic conditions",
+        "cultural_significance": "Indian cinnamon trade dates back over 4000 years; mentioned in ancient Egyptian texts as imported from India",
+        "preparation_method": "Bark added to tea and food; bark powder with honey for cold; cinnamon water for diabetes",
+        "folk_name": "True Cinnamon"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Improves insulin sensitivity and reduces fasting blood glucose levels",
+        "plant_part_used": "Bark",
+        "preparation": "Bark powder in warm water or added to food/tea",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Cinnamaldehyde and polyphenols enhance insulin receptor sensitivity; multiple clinical trials confirm effect"
+      },
+      {
+        "ailment": "Infection",
+        "treatment_description": "Powerful antimicrobial against bacteria, fungi, and viruses",
+        "plant_part_used": "Bark, oil",
+        "preparation": "Bark decoction or essential oil (diluted for topical use)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Cinnamaldehyde demonstrates broad-spectrum antimicrobial activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant, Mild nootropic",
+        "effect_on_nervous_system": "Aromatic compounds stimulate olfactory nerves and enhance cognitive alertness; warming effect on neural circulation",
+        "bioelectric_classification": "Neural warming stimulant",
+        "traditional_description": "Ayurveda classifies it as 'ushna virya' (warming potency) that kindles mental fire and sharpens the senses",
+        "modern_correlation": "Cinnamaldehyde activates TRPA1 receptors on sensory neurons, creating warmth sensation and neural stimulation; improves cerebral blood flow",
+        "neurotransmitter_effects": "Activates TRPA1 sensory channels; sodium benzoate metabolite of cinnamaldehyde increases BDNF and neurotrophin levels in brain"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Cinnamaldehyde",
+        "compound_type": "Phenylpropanoid aldehyde",
+        "biological_activity": "Antimicrobial, antidiabetic, anti-inflammatory, and thermogenic"
+      },
+      {
+        "compound_name": "Eugenol",
+        "compound_type": "Phenylpropanoid",
+        "biological_activity": "Analgesic, anti-inflammatory, and antimicrobial"
+      },
+      {
+        "compound_name": "Cinnamate",
+        "compound_type": "Phenylpropanoid ester",
+        "biological_activity": "Antifungal, antioxidant, and UV-protective"
+      }
+    ]
+  },
+  {
+    "common_name": "Elaichi",
+    "scientific_name": "Elettaria cardamomum",
+    "family": "Zingiberaceae",
+    "hindi_name": "Elaichi",
+    "sanskrit_name": "Ela",
+    "regional_names": {
+      "Tamil": "Elakkai",
+      "Telugu": "Yelakulu",
+      "Kannada": "Elakki",
+      "Malayalam": "Elam"
+    },
+    "description": "A perennial herb with aromatic seed pods, known as the 'Queen of Spices' and one of the most expensive spices in the world, native to the Western Ghats of India.",
+    "habitat": "Tropical evergreen forests, shaded understory at 600-1500m altitude",
+    "distribution": "Western Ghats — Kerala, Karnataka, and Tamil Nadu (Cardamom Hills)",
+    "parts_used": "Seeds (dried pods)",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and South Indian traditions",
+        "traditional_context": "Called 'Ela' in Ayurveda — used as a digestive, breath freshener, and in formulations for respiratory and cardiac conditions",
+        "cultural_significance": "India's most prized spice export for centuries; integral to chai, biryani, and sweets; symbol of hospitality",
+        "preparation_method": "Pods added to tea and food; seeds chewed after meals; powder used in medicine and desserts",
+        "folk_name": "Queen of Spices"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Aromatic carminative that relieves nausea, bloating, gas, and acid reflux",
+        "plant_part_used": "Seeds",
+        "preparation": "Seeds chewed after meals or added to tea",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "1,8-cineole and limonene demonstrate significant carminative and antispasmodic activity"
+      },
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Decongestant and expectorant properties help clear respiratory passages",
+        "plant_part_used": "Seeds",
+        "preparation": "Cardamom tea or seed decoction with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Essential oils demonstrate bronchodilatory and mucolytic effects"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine stimulant",
+        "effect_on_nervous_system": "Aromatic compounds stimulate olfactory neurons and have a mild uplifting effect on mood and alertness",
+        "bioelectric_classification": "Neural aromatic stimulant",
+        "traditional_description": "Ayurveda says cardamom 'opens the heart and mind' — its fragrance is said to bring clarity and joy",
+        "modern_correlation": "1,8-cineole acts on olfactory receptors and has been shown to improve cognitive performance and mood in aromatherapy studies",
+        "neurotransmitter_effects": "Olfactory stimulation activates limbic system pathways; 1,8-cineole enhances acetylcholine availability by inhibiting AChE"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "1,8-Cineole (Eucalyptol)",
+        "compound_type": "Monoterpene oxide",
+        "biological_activity": "Expectorant, bronchodilatory, anti-inflammatory, and cognitive enhancer"
+      },
+      {
+        "compound_name": "Alpha-terpinyl acetate",
+        "compound_type": "Monoterpene ester",
+        "biological_activity": "Antispasmodic, carminative, and antimicrobial"
+      },
+      {
+        "compound_name": "Limonene",
+        "compound_type": "Monoterpene",
+        "biological_activity": "Antioxidant, anticancer, and mood-elevating through aromatherapy"
+      }
+    ]
+  },
+  {
+    "common_name": "Laung",
+    "scientific_name": "Syzygium aromaticum",
+    "family": "Myrtaceae",
+    "hindi_name": "Laung",
+    "sanskrit_name": "Lavanga",
+    "regional_names": {
+      "Tamil": "Kirambu",
+      "Telugu": "Lavangalu",
+      "Kannada": "Lavanga",
+      "Malayalam": "Karampu"
+    },
+    "description": "An evergreen tree whose aromatic dried flower buds are one of the most medicinally active spices, containing exceptionally high concentrations of eugenol.",
+    "habitat": "Tropical maritime climates with high humidity",
+    "distribution": "Kerala, Tamil Nadu, Karnataka; also Andaman and Nicobar Islands",
+    "parts_used": "Flower buds (dried), essential oil",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Unani, and Siddha traditions",
+        "traditional_context": "Used across all Indian medical systems; the universal remedy for toothache in folk medicine; key component of 'paan' (betel leaf preparation)",
+        "cultural_significance": "Integral to Indian cuisine, rituals, and daily life; cloves placed in 'paan' offered to guests as a sign of respect",
+        "preparation_method": "Whole buds chewed for toothache; clove oil applied for dental pain; ground powder in food and medicine",
+        "folk_name": "Clove"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Pain",
+        "treatment_description": "Eugenol provides powerful local anesthetic and analgesic effects, particularly effective for dental pain",
+        "plant_part_used": "Flower buds, oil",
+        "preparation": "Clove oil applied directly to toothache; buds chewed for mouth pain",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Eugenol is an approved dental analgesic used widely in modern dentistry"
+      },
+      {
+        "ailment": "Infection",
+        "treatment_description": "One of the most potent natural antimicrobials, effective against bacteria, fungi, and viruses",
+        "plant_part_used": "Flower buds, oil",
+        "preparation": "Clove tea or oil preparation",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Eugenol demonstrates broad-spectrum antimicrobial activity at very low concentrations"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant, Local anesthetic",
+        "effect_on_nervous_system": "Eugenol blocks voltage-gated sodium channels in pain neurons, producing local anesthesia; also mildly stimulates CNS",
+        "bioelectric_classification": "Neural sodium channel blocker (local) and mild stimulant (systemic)",
+        "traditional_description": "Ayurveda describes clove as 'teekshna' (sharp/penetrating) — its action quickly reaches nerve endings and quiets pain signals",
+        "modern_correlation": "Eugenol inhibits Nav1.7 sodium channels on nociceptor neurons, blocking pain signal transmission — same mechanism as lidocaine",
+        "neurotransmitter_effects": "Blocks sodium channel-mediated pain signals locally; systemic eugenol has mild serotonergic and dopaminergic effects"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Eugenol",
+        "compound_type": "Phenylpropanoid",
+        "biological_activity": "Local anesthetic, analgesic, antimicrobial, and anti-inflammatory — 70-90% of clove oil"
+      },
+      {
+        "compound_name": "Eugenol acetate",
+        "compound_type": "Phenylpropanoid ester",
+        "biological_activity": "Anti-inflammatory, analgesic, and antioxidant"
+      },
+      {
+        "compound_name": "Beta-caryophyllene",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "Anti-inflammatory (CB2 receptor agonist), analgesic, and anxiolytic"
+      }
+    ]
+  },
+  {
+    "common_name": "Black Pepper",
+    "scientific_name": "Piper nigrum",
+    "family": "Piperaceae",
+    "hindi_name": "Kali Mirch",
+    "sanskrit_name": "Maricha",
+    "regional_names": {
+      "Tamil": "Milagu",
+      "Telugu": "Miriyalu",
+      "Kannada": "Menasu",
+      "Malayalam": "Kurumulaku"
+    },
+    "description": "A perennial climbing vine producing the world's most traded spice, called 'Black Gold' and 'King of Spices', native to the Malabar Coast of India.",
+    "habitat": "Tropical forests with high humidity and rainfall",
+    "distribution": "Kerala (Malabar Coast), Karnataka, Tamil Nadu, and Northeastern India",
+    "parts_used": "Fruit (peppercorn)",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and global trade history",
+        "traditional_context": "Key component of Trikatu formula; used in virtually every Ayurvedic preparation as a bio-enhancer; so valuable it was used as currency",
+        "cultural_significance": "Called 'Black Gold' — drove European exploration and colonization of India; Kerala's pepper trade shaped world history for millennia",
+        "preparation_method": "Ground pepper in food; Trikatu (pepper + long pepper + ginger) with honey; pepper milk for cold and cough",
+        "folk_name": "King of Spices"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Stimulates hydrochloric acid secretion, improves nutrient absorption, and acts as a powerful bio-enhancer for other compounds",
+        "plant_part_used": "Fruit",
+        "preparation": "Ground pepper in food or Trikatu formula",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Piperine increases bioavailability of curcumin by 2000% and enhances absorption of many nutrients and drugs"
+      },
+      {
+        "ailment": "Cough",
+        "treatment_description": "Expectorant and warming properties help clear congestion and soothe sore throat",
+        "plant_part_used": "Fruit",
+        "preparation": "Black pepper with honey, or pepper milk (hot milk with turmeric and pepper)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Piperine has demonstrated anti-tussive and bronchodilatory properties"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant, Nootropic",
+        "effect_on_nervous_system": "Piperine enhances neural signaling, improves cognitive function, and increases bioavailability of neural nutrients crossing the blood-brain barrier",
+        "bioelectric_classification": "Neural bioavailability enhancer and stimulant",
+        "traditional_description": "Ayurveda calls it 'Maricha' (sun-like) — it kindles the fires of digestion, metabolism, and mental acuity like the sun",
+        "modern_correlation": "Piperine inhibits P-glycoprotein and CYP3A4, dramatically increasing bioavailability of compounds crossing the blood-brain barrier; directly enhances serotonin and dopamine levels",
+        "neurotransmitter_effects": "Increases serotonin and dopamine by inhibiting MAO enzymes; enhances beta-endorphin release; increases bioavailability of neurotransmitter precursors"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Piperine",
+        "compound_type": "Alkaloid (Piperidine)",
+        "biological_activity": "Bio-enhancer (increases bioavailability 30-2000%), thermogenic, antidepressant, and cognitive enhancer"
+      },
+      {
+        "compound_name": "Piperonal",
+        "compound_type": "Phenolic aldehyde",
+        "biological_activity": "Anti-inflammatory, antimicrobial, and fragrance compound"
+      },
+      {
+        "compound_name": "Beta-caryophyllene",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "CB2 cannabinoid receptor agonist — anti-inflammatory and analgesic without psychoactive effects"
+      }
+    ]
+  },
+  {
+    "common_name": "Ginger",
+    "scientific_name": "Zingiber officinale",
+    "family": "Zingiberaceae",
+    "hindi_name": "Adrak",
+    "sanskrit_name": "Shunthi (dry), Ardraka (fresh)",
+    "regional_names": {
+      "Tamil": "Inji",
+      "Telugu": "Allam",
+      "Kannada": "Shunti",
+      "Malayalam": "Inchi"
+    },
+    "description": "A tropical rhizomatous perennial with pungent aromatic rhizomes, one of the most widely used medicinal plants globally and central to Indian cuisine and medicine.",
+    "habitat": "Tropical and subtropical regions with warm humid climate and rich soil",
+    "distribution": "Cultivated throughout India — Kerala, Karnataka, Assam, Meghalaya, and Odisha are major producers",
+    "parts_used": "Rhizome (fresh and dried)",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Siddha, Unani, and universal folk traditions",
+        "traditional_context": "Called 'Vishwabheshaja' (universal medicine) in Ayurveda — used in virtually every Indian household as both spice and medicine; part of Trikatu formula",
+        "cultural_significance": "Indispensable in Indian cuisine and medicine; ginger tea (adrak chai) is India's national beverage; fresh ginger offered to guests",
+        "preparation_method": "Fresh ginger tea for nausea and cold; dry ginger powder (Shunthi) in medicine; ginger juice with honey for cough",
+        "folk_name": "Adrak"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Stimulates digestive enzymes, reduces nausea, and accelerates gastric emptying",
+        "plant_part_used": "Rhizome",
+        "preparation": "Fresh ginger tea, or dried powder in food",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Gingerols and shogaols accelerate gastric emptying; multiple trials confirm anti-emetic efficacy superior to dimenhydrinate"
+      },
+      {
+        "ailment": "Inflammation",
+        "treatment_description": "Potent anti-inflammatory that inhibits COX and LOX pathways, reducing pain and swelling",
+        "plant_part_used": "Rhizome",
+        "preparation": "Fresh or dried ginger consumed regularly",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Gingerols inhibit prostaglandin and leukotriene synthesis comparable to NSAIDs in clinical studies"
+      },
+      {
+        "ailment": "Cough",
+        "treatment_description": "Warming expectorant that clears respiratory congestion and soothes sore throat",
+        "plant_part_used": "Rhizome",
+        "preparation": "Ginger tea with honey and lemon; ginger juice with tulsi",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "6-gingerol shows bronchodilatory and anti-inflammatory effects on airway smooth muscle"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine stimulant",
+        "effect_on_nervous_system": "Warming and stimulating to peripheral and central neural circuits; reduces nausea through vagal nerve modulation",
+        "bioelectric_classification": "Neural warming stimulant and vagal modulator",
+        "traditional_description": "Ayurveda says ginger 'kindles agni' (metabolic fire) throughout the body including the brain, promoting mental sharpness",
+        "modern_correlation": "6-gingerol and 6-shogaol activate TRPV1 channels on sensory neurons, creating warmth; also modulate vagal afferents to reduce nausea",
+        "neurotransmitter_effects": "Activates TRPV1 receptors on sensory neurons; modulates serotonergic vagal pathways for anti-emetic effect; mild MAO inhibition"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Gingerols (6-Gingerol)",
+        "compound_type": "Phenolic ketone",
+        "biological_activity": "Anti-inflammatory, anti-emetic, antioxidant, anticancer, and thermogenic"
+      },
+      {
+        "compound_name": "Shogaols (6-Shogaol)",
+        "compound_type": "Phenolic ketone",
+        "biological_activity": "More potent anti-inflammatory than gingerols; neuroprotective and anticancer"
+      },
+      {
+        "compound_name": "Zingerone",
+        "compound_type": "Phenolic ketone",
+        "biological_activity": "Antioxidant, anti-inflammatory, and anti-diarrheal"
+      }
+    ]
+  },
+  {
+    "common_name": "Vetiver",
+    "scientific_name": "Chrysopogon zizanioides",
+    "family": "Poaceae",
+    "hindi_name": "Khus",
+    "sanskrit_name": "Ushira",
+    "regional_names": {
+      "Tamil": "Vetiver",
+      "Telugu": "Vattiveru",
+      "Kannada": "Laavancha",
+      "Malayalam": "Ramacham"
+    },
+    "description": "A perennial bunchgrass with deep fragrant roots that yield a precious essential oil, renowned for its cooling properties in Indian traditional medicine and perfumery.",
+    "habitat": "Tropical and subtropical regions, grows in various soil types including waterlogged areas",
+    "distribution": "Throughout India — especially Tamil Nadu, Rajasthan, UP, and Kerala",
+    "parts_used": "Roots, essential oil",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and Indian cultural practices",
+        "traditional_context": "Called 'Ushira' (that which cools) — the supreme cooling herb; roots woven into blinds (khus ki tatti) for natural air cooling in summer",
+        "cultural_significance": "Khus sherbet is a beloved Indian summer drink; roots used in evaporative cooling systems for centuries; oil used in luxury perfumery",
+        "preparation_method": "Root syrup (khus sherbet) for cooling drink; essential oil for aromatherapy; roots soaked in water for fragrant cooling",
+        "folk_name": "Khus Grass"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Heat-related conditions",
+        "treatment_description": "Profoundly cooling herb that reduces body heat, treats heat stroke, and alleviates burning sensations",
+        "plant_part_used": "Root",
+        "preparation": "Khus sherbet or root-infused water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Traditional use validated; root compounds demonstrate hypothermic and antipyretic properties"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Vetiver essential oil is one of the most grounding and calming aromatherapy oils",
+        "plant_part_used": "Root oil",
+        "preparation": "Essential oil in diffuser or diluted for topical application",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Aromatherapy studies show vetiver oil reduces anxiety scores and cortisol levels"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine sedative, Anxiolytic",
+        "effect_on_nervous_system": "Deeply grounding and calming to the nervous system; reduces hyperexcitability of neural circuits",
+        "bioelectric_classification": "Neural coolant and bioelectric dampener",
+        "traditional_description": "Ayurveda says vetiver cools 'pitta' excess in the mind — the burning agitation that causes anger, insomnia, and restlessness",
+        "modern_correlation": "Vetiverol and khusimol in the essential oil modulate GABA receptors and reduce cortisol levels, calming overactive neural circuits",
+        "neurotransmitter_effects": "GABAergic activity for calming; reduces cortisol and adrenaline levels; grounds the nervous system through olfactory-limbic pathways"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Vetiverol",
+        "compound_type": "Sesquiterpene alcohol",
+        "biological_activity": "Anxiolytic, cooling, and anti-inflammatory"
+      },
+      {
+        "compound_name": "Khusimol",
+        "compound_type": "Sesquiterpene alcohol",
+        "biological_activity": "Sedative, cooling, and grounding — key component of vetiver's calming fragrance"
+      },
+      {
+        "compound_name": "Vetivone",
+        "compound_type": "Sesquiterpene ketone",
+        "biological_activity": "Anti-inflammatory, antioxidant, and thermolytic (heat-reducing)"
+      }
+    ]
+  },
+  {
+    "common_name": "Sandalwood",
+    "scientific_name": "Santalum album",
+    "family": "Santalaceae",
+    "hindi_name": "Chandan",
+    "sanskrit_name": "Chandana",
+    "regional_names": {
+      "Tamil": "Santhanam",
+      "Telugu": "Gandham",
+      "Kannada": "Gandha",
+      "Malayalam": "Chandanam"
+    },
+    "description": "A small evergreen hemiparasitic tree yielding the most precious aromatic heartwood in the world, sacred in Indian culture and valued for its cooling medicinal properties.",
+    "habitat": "Dry deciduous forests, grows as hemiparasite on roots of other trees",
+    "distribution": "Karnataka (Mysore region), Tamil Nadu, Kerala, and Andhra Pradesh",
+    "parts_used": "Heartwood, essential oil",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Hindu, Buddhist, and Jain traditions",
+        "traditional_context": "Among the most sacred substances in Indian culture; sandalwood paste applied to forehead in worship; used in meditation for thousands of years",
+        "cultural_significance": "Used in every Hindu life ceremony from birth to death; Buddhist and Jain rituals; Mysore's sandalwood industry is a cultural heritage",
+        "preparation_method": "Wood rubbed on stone with water to make cooling paste; oil used in aromatherapy; paste applied to forehead for headache",
+        "folk_name": "Chandan"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Skin disorders",
+        "treatment_description": "Cooling, antiseptic paste soothes skin inflammation, acne, and rashes; promotes clear complexion",
+        "plant_part_used": "Heartwood",
+        "preparation": "Wood paste (rubbed on stone with water) applied topically",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Alpha-santalol demonstrates anti-inflammatory, antimicrobial, and skin-soothing properties"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Sandalwood fragrance is profoundly calming and is used in meditation and prayer for mental peace",
+        "plant_part_used": "Heartwood, oil",
+        "preparation": "Essential oil in diffuser; paste applied to forehead (third eye) for meditation",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical aromatherapy studies show significant reduction in anxiety and blood pressure from sandalwood inhalation"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine sedative, Anxiolytic",
+        "effect_on_nervous_system": "Alpha-santalol produces calming effects on the nervous system, reduces sympathetic arousal, and promotes meditative states",
+        "bioelectric_classification": "Neural pacifier and meditation enhancer",
+        "traditional_description": "Chandana is applied to the 'ajna chakra' (third eye) to cool the mind, enhance concentration, and facilitate spiritual awareness",
+        "modern_correlation": "Alpha-santalol activates olfactory receptors connected to the limbic system, reducing amygdala activation and sympathetic nervous system arousal",
+        "neurotransmitter_effects": "Reduces cortisol and noradrenaline through olfactory-limbic pathway; mild GABAergic enhancement; promotes alpha brain wave production"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Alpha-santalol",
+        "compound_type": "Sesquiterpene alcohol",
+        "biological_activity": "Anti-inflammatory, anticancer, anxiolytic, and sedative — primary active compound"
+      },
+      {
+        "compound_name": "Beta-santalol",
+        "compound_type": "Sesquiterpene alcohol",
+        "biological_activity": "Antimicrobial, anti-inflammatory, and fragrance compound"
+      },
+      {
+        "compound_name": "Santalic acid",
+        "compound_type": "Sesquiterpene acid",
+        "biological_activity": "Astringent, antimicrobial, and skin-healing"
+      }
+    ]
+  },
+  {
+    "common_name": "Ashoka",
+    "scientific_name": "Saraca asoca",
+    "family": "Fabaceae",
+    "hindi_name": "Ashoka",
+    "sanskrit_name": "Ashoka",
+    "regional_names": {
+      "Tamil": "Asogam",
+      "Telugu": "Asokamu",
+      "Kannada": "Ashoka",
+      "Malayalam": "Asokam"
+    },
+    "description": "A sacred evergreen tree with brilliant orange-red flowers, the most important herb in Ayurveda for female reproductive health, named for removing sorrow.",
+    "habitat": "Evergreen forests near streams and river banks",
+    "distribution": "Western Ghats, Eastern Ghats, and Central India; cultivated in gardens throughout India",
+    "parts_used": "Bark, flowers, seeds",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Hindu and Buddhist traditions, Ayurveda",
+        "traditional_context": "Name means 'without sorrow' — dedicated to relieving women's suffering; sacred in Buddhism as the tree under which Buddha was born",
+        "cultural_significance": "One of the five sacred trees in Hindu tradition; integral to temple gardens; bark is the most valued part for medicine",
+        "preparation_method": "Bark decoction with milk for menstrual disorders; Ashokarishta is a classical Ayurvedic tonic wine preparation",
+        "folk_name": "Sorrowless Tree"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Reproductive health",
+        "treatment_description": "Primary uterine tonic that regulates menstrual cycles, controls excessive bleeding, and supports overall reproductive health",
+        "plant_part_used": "Bark",
+        "preparation": "Bark decoction with milk, or Ashokarishta (fermented preparation)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Bark contains estrogen-like compounds that help regulate menstrual function and uterine health"
+      },
+      {
+        "ailment": "Pain",
+        "treatment_description": "Analgesic properties help reduce menstrual cramps and abdominal pain",
+        "plant_part_used": "Bark",
+        "preparation": "Bark decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Anti-prostaglandin activity reduces uterine contractions and pain"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine sedative",
+        "effect_on_nervous_system": "Calming effect on the nervous system, reduces emotional distress and hormonal mood fluctuations",
+        "bioelectric_classification": "Emotional bioelectric stabilizer",
+        "traditional_description": "The tree that removes 'shoka' (grief) — calms emotional turbulence and restores mental peace, especially in women",
+        "modern_correlation": "Phytoestrogenic compounds help stabilize hormonal fluctuations that affect neural excitability and mood regulation",
+        "neurotransmitter_effects": "Phytoestrogenic modulation of serotonin receptors; stabilizes estrogen-related mood and neural excitability fluctuations"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Catechin",
+        "compound_type": "Flavanol",
+        "biological_activity": "Antioxidant, uterine tonic, and estrogen-modulating"
+      },
+      {
+        "compound_name": "Epicatechin",
+        "compound_type": "Flavanol",
+        "biological_activity": "Antioxidant, anti-inflammatory, and cardioprotective"
+      },
+      {
+        "compound_name": "Haematoxylin",
+        "compound_type": "Flavonoid",
+        "biological_activity": "Uterine stimulant, hemostatic, and anti-inflammatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Gudmar",
+    "scientific_name": "Gymnema sylvestre",
+    "family": "Apocynaceae",
+    "hindi_name": "Gudmar",
+    "sanskrit_name": "Meshashringi",
+    "regional_names": {
+      "Tamil": "Sirukurinjan",
+      "Telugu": "Podapatri",
+      "Kannada": "Sannagerasehambu",
+      "Malayalam": "Chakkarakolli"
+    },
+    "description": "A woody climbing vine whose leaves have the remarkable property of temporarily suppressing the ability to taste sweetness, making it the most valued antidiabetic herb.",
+    "habitat": "Tropical and subtropical deciduous forests",
+    "distribution": "Central and Southern India — Madhya Pradesh, Maharashtra, Tamil Nadu, Kerala",
+    "parts_used": "Leaves",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic tradition and rural folk medicine",
+        "traditional_context": "Name 'Gudmar' literally means 'sugar destroyer' — chewing a leaf renders the tongue unable to taste sweetness for 1-2 hours; used for 2000+ years for diabetes",
+        "cultural_significance": "Demonstration of the leaf's sugar-blocking effect is a powerful tool in ethnobotanical education; increasingly studied for modern drug development",
+        "preparation_method": "Fresh leaves chewed to demonstrate sugar-blocking effect; leaf powder with water for diabetes management",
+        "folk_name": "Sugar Destroyer"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Diabetes",
+        "treatment_description": "Gymnemic acids block sugar receptors on tongue and intestine, reduce sugar absorption, and promote insulin secretion",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf powder or standardized extract (25% gymnemic acid)",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Gymnemic acids reduce intestinal glucose absorption by 50%; stimulate beta cell regeneration in clinical studies"
+      },
+      {
+        "ailment": "Obesity",
+        "treatment_description": "Reduces sugar cravings and inhibits fat accumulation by blocking sweet taste receptors and lipid absorption",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf extract or tea before meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Studies show reduced sweet food consumption and body weight with regular gymnema supplementation"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Sensory nerve modulator",
+        "effect_on_nervous_system": "Gymnemic acids structurally mimic sugar molecules and competitively block sweet taste receptors on gustatory neurons",
+        "bioelectric_classification": "Gustatory neural blocker",
+        "traditional_description": "Literally 'destroys' the perception of sweetness — Ayurveda uses this to reduce 'madhura rasa prabhava' (excess sweet taste influence) on body and mind",
+        "modern_correlation": "Gymnemic acid molecules bind to T1R2/T1R3 sweet taste receptors on taste bud neurons, preventing glucose from activating gustatory nerve signals",
+        "neurotransmitter_effects": "Blocks sweet taste signal transduction at gustatory nerve endings; reduces dopaminergic reward signaling from sweet foods"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Gymnemic acids",
+        "compound_type": "Triterpenoid saponin",
+        "biological_activity": "Block sweet taste receptors, reduce intestinal glucose absorption, stimulate insulin secretion, and promote beta cell regeneration"
+      },
+      {
+        "compound_name": "Gymnemasaponins",
+        "compound_type": "Oleanane-type saponin",
+        "biological_activity": "Anti-sweet, hypoglycemic, and lipid-lowering"
+      },
+      {
+        "compound_name": "Gurmarin",
+        "compound_type": "Polypeptide",
+        "biological_activity": "Sweet taste-suppressing peptide that blocks gustatory neural signaling"
+      }
+    ]
+  },
+  {
+    "common_name": "Vacha",
+    "scientific_name": "Acorus calamus",
+    "family": "Acoraceae",
+    "hindi_name": "Bach",
+    "sanskrit_name": "Vacha",
+    "regional_names": {
+      "Tamil": "Vasambu",
+      "Telugu": "Vasa",
+      "Kannada": "Baje",
+      "Malayalam": "Vayambu"
+    },
+    "description": "A semi-aquatic perennial herb with aromatic rhizomes, one of the most important brain and speech-promoting herbs in Ayurveda, used since Vedic times.",
+    "habitat": "Marshy wetlands, pond edges, and stream banks",
+    "distribution": "Throughout India — Himalayan foothills, Kashmir, Manipur, Nagaland, and wetlands across the country",
+    "parts_used": "Rhizome",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic and tribal traditions",
+        "traditional_context": "Called 'Vacha' (speech) — the supreme herb for improving speech, voice, and cognitive articulation; one of the oldest Medhya herbs in Vedic literature",
+        "cultural_significance": "Rhizome given to children by tribal communities to promote speech development; used in Vedic rituals for enhancing oratory",
+        "preparation_method": "Rhizome powder with honey for speech and memory; paste applied to tongue of infants for speech development; powder with milk",
+        "folk_name": "Sweet Flag"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Memory and cognition",
+        "treatment_description": "Enhances memory, speech articulation, and overall cognitive function; used for learning disabilities",
+        "plant_part_used": "Rhizome",
+        "preparation": "Rhizome powder with honey or warm milk",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Beta-asarone enhances memory in animal models; improves synaptic transmission in hippocampal neurons"
+      },
+      {
+        "ailment": "Respiratory disorders",
+        "treatment_description": "Expectorant and antispasmodic that relieves bronchospasm and clears phlegm",
+        "plant_part_used": "Rhizome",
+        "preparation": "Rhizome powder or decoction",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Beta-asarone shows bronchodilatory and anti-asthmatic activity"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nootropic, Nervine stimulant",
+        "effect_on_nervous_system": "Stimulates speech centers in the brain, enhances synaptic transmission speed, and promotes neural connectivity in language areas",
+        "bioelectric_classification": "Neural stimulant and speech center activator",
+        "traditional_description": "The supreme 'Vak Siddhi' (speech-perfecting) herb — said to make speech as clear as a bell and memory as sharp as a diamond",
+        "modern_correlation": "Beta-asarone modulates ion channel conductance in hippocampal and cortical neurons, enhancing signal propagation speed and synaptic efficiency",
+        "neurotransmitter_effects": "Enhances cholinergic transmission (increases acetylcholine); modulates GABAergic inhibition for optimal neural excitability balance"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Beta-asarone",
+        "compound_type": "Phenylpropanoid",
+        "biological_activity": "Nootropic, neuroprotective, anti-epileptic, and memory-enhancing"
+      },
+      {
+        "compound_name": "Alpha-asarone",
+        "compound_type": "Phenylpropanoid",
+        "biological_activity": "Sedative, muscle relaxant, and neuroprotective"
+      },
+      {
+        "compound_name": "Acorenone",
+        "compound_type": "Sesquiterpene",
+        "biological_activity": "Anti-inflammatory, antifungal, and insecticidal"
+      }
+    ]
+  },
+  {
+    "common_name": "Bhumi Amla",
+    "scientific_name": "Phyllanthus niruri",
+    "family": "Phyllanthaceae",
+    "hindi_name": "Bhumi Amla",
+    "sanskrit_name": "Bhumyamalaki",
+    "regional_names": {
+      "Tamil": "Keezhanelli",
+      "Telugu": "Nela Usiri",
+      "Kannada": "Nela Nelli",
+      "Malayalam": "Keezhar Nelli"
+    },
+    "description": "A small annual herb that grows close to the ground with tiny fruits resembling amla, renowned worldwide for its liver and kidney protective properties.",
+    "habitat": "Tropical and subtropical regions, grows as a weed in cultivated and waste areas",
+    "distribution": "Throughout India — extremely common in all tropical and subtropical regions",
+    "parts_used": "Whole plant",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "Ayurvedic, Siddha, and folk traditions",
+        "traditional_context": "Called 'Bhumi Amla' (amla of the earth) because the small fruits on the underside of leaves resemble amla; Tamil Siddha medicine calls it 'Keezhanelli' (below-amla)",
+        "cultural_significance": "One of the most commonly used household herbs in rural India for jaundice and kidney stones; grows abundantly as a weed",
+        "preparation_method": "Whole plant juice consumed fresh for liver and kidney conditions; dried powder with buttermilk",
+        "folk_name": "Stonebreaker"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Liver disorders",
+        "treatment_description": "One of the most potent hepatoprotective herbs, effective in hepatitis B and liver damage",
+        "plant_part_used": "Whole plant",
+        "preparation": "Fresh plant juice or dried powder with water",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Phyllanthin and hypophyllanthin show hepatoprotective activity; clinical trials confirm efficacy in chronic hepatitis B"
+      },
+      {
+        "ailment": "Kidney disorders",
+        "treatment_description": "Helps dissolve kidney and gallbladder stones; name 'stonebreaker' reflects this property",
+        "plant_part_used": "Whole plant",
+        "preparation": "Fresh juice or decoction consumed regularly",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Clinical studies demonstrate lithotriptic activity — reduces kidney stone size and prevents recurrence"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Mild nervine tonic",
+        "effect_on_nervous_system": "Hepatoprotective action ensures proper detoxification of neurotoxins from the bloodstream",
+        "bioelectric_classification": "Neural detoxifier (via hepatic support)",
+        "traditional_description": "By protecting the liver — the body's primary filter — it ensures that toxins that could cloud the mind are properly neutralized",
+        "modern_correlation": "Efficient hepatic function is essential for clearing ammonia and other neurotoxic metabolites that impair neural function",
+        "neurotransmitter_effects": "Indirect support of neural health through hepatic clearance of neurotoxic compounds (ammonia, bilirubin)"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Phyllanthin",
+        "compound_type": "Lignan",
+        "biological_activity": "Hepatoprotective, anti-inflammatory, and antiviral (anti-hepatitis B)"
+      },
+      {
+        "compound_name": "Hypophyllanthin",
+        "compound_type": "Lignan",
+        "biological_activity": "Hepatoprotective, antitumor, and immunomodulatory"
+      },
+      {
+        "compound_name": "Niranthin",
+        "compound_type": "Lignan",
+        "biological_activity": "Anti-inflammatory, antiviral, and lithotriptic (stone-dissolving)"
+      }
+    ]
+  },
+  {
+    "common_name": "Lemongrass",
+    "scientific_name": "Cymbopogon citratus",
+    "family": "Poaceae",
+    "hindi_name": "Nimbu Ghas",
+    "sanskrit_name": "Bhustrina",
+    "regional_names": {
+      "Tamil": "Elumichai Pul",
+      "Telugu": "Nimma Gaddi",
+      "Kannada": "Nimbe Hullu",
+      "Malayalam": "Inchipullu"
+    },
+    "description": "A tall aromatic tropical grass with lemon-scented leaves, widely used in Indian folk medicine as a digestive, antipyretic, and calming tea, and in aromatherapy for stress relief.",
+    "habitat": "Tropical and subtropical regions, well-drained fertile soil with adequate rainfall",
+    "distribution": "Throughout India — Kerala, Karnataka, Tamil Nadu, and Northeastern states",
+    "parts_used": "Leaves, essential oil",
+    "image_url": null,
+    "ethnobotanical": [
+      {
+        "community_source": "South Indian and Northeastern folk traditions",
+        "traditional_context": "Used as a fever remedy and digestive tea in folk medicine; essential oil widely used in aromatherapy and as a mosquito repellent",
+        "cultural_significance": "Grown in household gardens as a natural mosquito deterrent; lemongrass tea gaining popularity as a health beverage",
+        "preparation_method": "Fresh leaves steeped as tea; essential oil for aromatherapy and massage; leaves used in cooking",
+        "folk_name": "Fever Grass"
+      }
+    ],
+    "medicinal_uses": [
+      {
+        "ailment": "Fever",
+        "treatment_description": "Antipyretic and diaphoretic properties help reduce fever by promoting sweating",
+        "plant_part_used": "Leaves",
+        "preparation": "Leaf tea or decoction with honey",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Citral demonstrates antipyretic and anti-inflammatory activity"
+      },
+      {
+        "ailment": "Digestion",
+        "treatment_description": "Relieves stomach cramps, bloating, and indigestion through antispasmodic action",
+        "plant_part_used": "Leaves",
+        "preparation": "Fresh leaf tea after meals",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Citral and geraniol show significant antispasmodic and carminative effects"
+      },
+      {
+        "ailment": "Stress and anxiety",
+        "treatment_description": "Calming aroma reduces anxiety and promotes relaxation through aromatherapy",
+        "plant_part_used": "Essential oil",
+        "preparation": "Oil in diffuser or diluted for massage",
+        "dosage_notes": "Consult a practitioner for appropriate dosage",
+        "scientific_evidence": "Aromatherapy studies show reduced anxiety and improved mood with lemongrass oil"
+      }
+    ],
+    "bioelectric_properties": [
+      {
+        "nervine_action": "Nervine relaxant",
+        "effect_on_nervous_system": "Calms nervous system excitability, reduces muscle tension, and promotes relaxation",
+        "bioelectric_classification": "Neural relaxant",
+        "traditional_description": "Folk medicine describes it as cooling the mind and settling restless thoughts, promoting peaceful sleep",
+        "modern_correlation": "Citral and myrcene in the essential oil modulate GABAergic and glycinergic inhibitory neurotransmission",
+        "neurotransmitter_effects": "Enhances GABA receptor sensitivity; myrcene potentiates sedative effects; citral reduces neuronal excitability"
+      }
+    ],
+    "chemical_compounds": [
+      {
+        "compound_name": "Citral (Geranial + Neral)",
+        "compound_type": "Monoterpene aldehyde",
+        "biological_activity": "Antimicrobial, anti-inflammatory, anticancer, and sedative — 65-85% of essential oil"
+      },
+      {
+        "compound_name": "Myrcene",
+        "compound_type": "Monoterpene",
+        "biological_activity": "Analgesic, sedative, anti-inflammatory, and muscle relaxant"
+      },
+      {
+        "compound_name": "Geraniol",
+        "compound_type": "Monoterpene alcohol",
+        "biological_activity": "Antimicrobial, antioxidant, and insect repellent"
+      }
+    ]
+  }
+]

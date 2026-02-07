@@ -1,0 +1,136 @@
+// Training data for intent classification
+
+export const TRAINING_DATA = [
+  {
+    intent: 'greeting',
+    examples: [
+      'hello', 'hi', 'hey', 'good morning', 'good afternoon', 'good evening',
+      'hi there', 'hello there', 'hey there', 'greetings', 'namaste',
+      'howdy', 'what is up', 'whats up', 'hiya', 'welcome',
+    ],
+  },
+  {
+    intent: 'goodbye',
+    examples: [
+      'bye', 'goodbye', 'see you', 'take care', 'farewell', 'see you later',
+      'good night', 'bye bye', 'thanks bye', 'thank you goodbye', 'quit', 'exit',
+    ],
+  },
+  {
+    intent: 'help',
+    examples: [
+      'help', 'what can you do', 'how do you work', 'what are your features',
+      'help me', 'i need help', 'what should i ask', 'guide me',
+      'how to use', 'what do you know', 'capabilities', 'instructions',
+      'show me what you can do', 'how can you help me',
+    ],
+  },
+  {
+    intent: 'plant_info',
+    examples: [
+      'tell me about ashwagandha', 'what is tulsi', 'information about neem',
+      'describe brahmi', 'details of amla', 'show me info on turmeric',
+      'what do you know about giloy', 'give me details about aloe vera',
+      'explain about arjuna plant', 'facts about shatavari',
+      'scientific name of neem', 'what is the family of tulsi',
+      'where does ashwagandha grow', 'habitat of brahmi',
+      'common name', 'botanical name', 'hindi name of',
+      'what plant is this', 'plant description', 'plant information',
+      'tell me about this herb', 'what is this plant called in hindi',
+      'sanskrit name of', 'regional names of',
+    ],
+  },
+  {
+    intent: 'medicinal_use',
+    examples: [
+      'what are the medicinal uses of ashwagandha', 'health benefits of tulsi',
+      'how is neem used in medicine', 'medicinal properties of turmeric',
+      'what does brahmi treat', 'healing properties of amla',
+      'therapeutic uses', 'what ailments does it treat',
+      'medical uses of giloy', 'traditional medicine uses',
+      'how is this plant used in ayurveda', 'ayurvedic uses',
+      'what diseases can this cure', 'treatment using plants',
+      'herbal remedy', 'what is this plant good for',
+      'uses in traditional medicine', 'folk medicine applications',
+    ],
+  },
+  {
+    intent: 'plant_for_ailment',
+    examples: [
+      'which plant helps with fever', 'what herb is good for cold',
+      'plant for headache', 'herbs for stomach pain',
+      'natural remedy for cough', 'plant to help with anxiety',
+      'what can i use for skin problems', 'herbal treatment for inflammation',
+      'which plant treats diabetes', 'remedy for joint pain',
+      'plant for stress relief', 'herbs that help with sleep',
+      'what plant is good for digestion', 'natural cure for wound healing',
+      'plants for blood pressure', 'herb for immunity boost',
+      'suggest a plant for hair fall', 'what helps with arthritis',
+      'plants used for respiratory problems', 'herbs for liver health',
+      'remedy for sore throat', 'plant for muscle pain',
+      'which plants help with depression', 'herbal remedy for infection',
+    ],
+  },
+  {
+    intent: 'bioelectric_query',
+    examples: [
+      'bioelectric properties', 'nervine tonic plants', 'nervine action',
+      'effect on nervous system', 'plants that affect nerves',
+      'bio-impulsive properties', 'bioelectrical activity',
+      'which plants are nervine relaxants', 'nervine stimulant herbs',
+      'how does this plant affect the brain', 'neurotransmitter effects',
+      'plants that calm the nervous system', 'sedative herbs',
+      'adaptogenic plants', 'nootropic herbs', 'brain tonic plants',
+      'list nervine tonic plants', 'herbs for neural health',
+      'plants with GABAergic effects', 'serotonergic plants',
+      'calming the nerves', 'soothing the mind',
+      'bioelectric classification', 'nervine properties',
+    ],
+  },
+  {
+    intent: 'ethnobotanical_query',
+    examples: [
+      'traditional uses', 'tribal knowledge', 'folk medicine',
+      'which communities use this plant', 'cultural significance',
+      'how do tribal people use this', 'indigenous knowledge',
+      'ethnobotanical information', 'traditional preparation methods',
+      'ayurvedic tradition', 'siddha medicine uses',
+      'unani medicine', 'folk healers', 'village medicine',
+      'how is this plant used traditionally in india',
+      'which tribes use ashwagandha', 'cultural importance',
+      'ritual use of plants', 'sacred plants in india',
+      'traditional community knowledge', 'ancient indian plant usage',
+    ],
+  },
+  {
+    intent: 'chemical_compound',
+    examples: [
+      'chemical compounds in ashwagandha', 'active ingredients',
+      'phytochemicals', 'what chemicals are in this plant',
+      'alkaloids in', 'flavonoids present', 'compounds found in',
+      'active constituents of tulsi', 'chemical composition',
+      'bioactive compounds', 'pharmacological compounds',
+      'what gives this plant its medicinal properties',
+      'tannins in', 'terpenoids', 'saponins',
+      'withanolides', 'curcuminoids', 'essential oils in',
+    ],
+  },
+  {
+    intent: 'list_plants',
+    examples: [
+      'list all plants', 'show all plants', 'show me all herbs',
+      'what plants do you have', 'give me a list of plants',
+      'how many plants are in the database', 'show plant catalog',
+      'display all medicinal plants', 'all plants available',
+      'browse plants', 'plant directory', 'catalog of herbs',
+    ],
+  },
+  {
+    intent: 'thanks',
+    examples: [
+      'thank you', 'thanks', 'thanks a lot', 'thank you very much',
+      'appreciate it', 'that was helpful', 'great answer',
+      'wonderful', 'helpful', 'nice', 'good job',
+    ],
+  },
+];

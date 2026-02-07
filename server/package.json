@@ -1,0 +1,17 @@
+{
+  "name": "prakriti-server",
+  "version": "1.0.0",
+  "description": "Backend API for Prakriti Ethnobotanical Knowledge System",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  }
+}
